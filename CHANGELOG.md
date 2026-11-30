@@ -1,5 +1,42 @@
 # Changelog
 
+## [2.3.0](https://github.com/cloudpunks/keycloak-theme/compare/v2.2.0...v2.3.0) (2026-11-30)
+
+* automated release update [skip ci] ([a652021](https://github.com/cloudpunks/keycloak-theme/commit/a65202159f27b4c31ffdce941c1acf120ec5f860))
+* **locks:** lock file maintenance ([#108](https://github.com/cloudpunks/keycloak-theme/issues/108)) ([ed12c20](https://github.com/cloudpunks/keycloak-theme/commit/ed12c20bedcf204d208b0b6344672297c42bb8e9))
+* **locks:** lock file maintenance ([#125](https://github.com/cloudpunks/keycloak-theme/issues/125)) ([5ee58e8](https://github.com/cloudpunks/keycloak-theme/commit/5ee58e8c6a703e7899b8d30f751dceabdbbd90ba))
+
+### Features
+
+* **minor:** update dependency eslint to v10.15.0 ([#99](https://github.com/cloudpunks/keycloak-theme/issues/99)) ([7e91e98](https://github.com/cloudpunks/keycloak-theme/commit/7e91e9838f4395b8a005dc3fb01c8b12b87552a9))
+* **minor:** update dependency lucide-react to v1.73.0 ([#100](https://github.com/cloudpunks/keycloak-theme/issues/100)) ([deccdc7](https://github.com/cloudpunks/keycloak-theme/commit/deccdc7598ade2de5e733f634a8e34e3deccfcbd))
+* **minor:** update dependency lucide-react to v1.74.0 ([#104](https://github.com/cloudpunks/keycloak-theme/issues/104)) ([0580d0c](https://github.com/cloudpunks/keycloak-theme/commit/0580d0c0135dfca6b2dc4229bbf44d7ebadd8cb8))
+* **minor:** update dependency lucide-react to v1.75.0 ([#105](https://github.com/cloudpunks/keycloak-theme/issues/105)) ([da84f24](https://github.com/cloudpunks/keycloak-theme/commit/da84f24a7bab695419313cb32d2ab017b4dfa0ef))
+* **minor:** update dependency lucide-react to v1.76.0 ([#106](https://github.com/cloudpunks/keycloak-theme/issues/106)) ([3cd4724](https://github.com/cloudpunks/keycloak-theme/commit/3cd4724bd0d9c105b9ff253d6757aad37bda34b8))
+* **minor:** update dependency lucide-react to v1.77.0 ([#110](https://github.com/cloudpunks/keycloak-theme/issues/110)) ([8f3201b](https://github.com/cloudpunks/keycloak-theme/commit/8f3201b9638af75d75022bebc08627cbaa5165e7))
+* **minor:** update dependency lucide-react to v1.78.0 ([#111](https://github.com/cloudpunks/keycloak-theme/issues/111)) ([6fd8a43](https://github.com/cloudpunks/keycloak-theme/commit/6fd8a430f46263f139b620def8c8db3b878c65e0))
+* **minor:** update dependency lucide-react to v1.79.0 ([#113](https://github.com/cloudpunks/keycloak-theme/issues/113)) ([4babb60](https://github.com/cloudpunks/keycloak-theme/commit/4babb60ced6a0ed842ea417b70d8c4ce77984a93))
+* **minor:** update dependency lucide-react to v1.80.0 ([#119](https://github.com/cloudpunks/keycloak-theme/issues/119)) ([0742972](https://github.com/cloudpunks/keycloak-theme/commit/0742972e4cba8483213c7fdf9cdf31d17f3ddb08))
+* **minor:** update dependency lucide-react to v1.81.0 ([#123](https://github.com/cloudpunks/keycloak-theme/issues/123)) ([518ec31](https://github.com/cloudpunks/keycloak-theme/commit/518ec31491d31f91fd4e3515e97a4e33c0592ee2))
+* **minor:** update dependency typescript-eslint to v8.73.0 ([#103](https://github.com/cloudpunks/keycloak-theme/issues/103)) ([a9eb8b3](https://github.com/cloudpunks/keycloak-theme/commit/a9eb8b3d73d8d3b0e772619f96d8295b73b7a57e))
+* **minor:** update dependency typescript-eslint to v8.74.0 ([#112](https://github.com/cloudpunks/keycloak-theme/issues/112)) ([5930cee](https://github.com/cloudpunks/keycloak-theme/commit/5930cee38bf48f34bef7ab4114e38ab35a767fa7))
+* **minor:** update dependency vite to v8.4.0 ([#124](https://github.com/cloudpunks/keycloak-theme/issues/124)) ([9f61069](https://github.com/cloudpunks/keycloak-theme/commit/9f61069eca13ee8be0f64f21b795603ede6cb19b))
+
+### Bugfixes
+
+* **patch:** update dependency @types/node to v26.6.10 ([#116](https://github.com/cloudpunks/keycloak-theme/issues/116)) ([0357886](https://github.com/cloudpunks/keycloak-theme/commit/035788628e0111c0e09dd3b81961c9ab25de52b3))
+* **patch:** update dependency @types/node to v26.6.11 ([#121](https://github.com/cloudpunks/keycloak-theme/issues/121)) ([ae75615](https://github.com/cloudpunks/keycloak-theme/commit/ae75615dd82740943ae1a69cedb2ba219ba0f94f))
+* **patch:** update dependency @types/node to v26.6.7 ([#114](https://github.com/cloudpunks/keycloak-theme/issues/114)) ([276d3e2](https://github.com/cloudpunks/keycloak-theme/commit/276d3e275fbb1bd36ff55de22e180bc7a676c05c))
+* **patch:** update dependency @types/react to v19.3.1 ([#115](https://github.com/cloudpunks/keycloak-theme/issues/115)) ([fe32e90](https://github.com/cloudpunks/keycloak-theme/commit/fe32e90ead42cfb42fb3a94b96a6ee75858ea858))
+* **patch:** update dependency @types/react to v19.3.2 ([#117](https://github.com/cloudpunks/keycloak-theme/issues/117)) ([9631cc0](https://github.com/cloudpunks/keycloak-theme/commit/9631cc0ebf78cbc9653f71a6d557476d4379a43d))
+* **patch:** update dependency @types/react to v19.3.3 ([#120](https://github.com/cloudpunks/keycloak-theme/issues/120)) ([26dcf98](https://github.com/cloudpunks/keycloak-theme/commit/26dcf987b816025ee38631a85dac0c77d3112459))
+* **patch:** update dependency eslint-plugin-react-refresh to v0.5.8 ([#101](https://github.com/cloudpunks/keycloak-theme/issues/101)) ([8d53217](https://github.com/cloudpunks/keycloak-theme/commit/8d53217d035e202e0d9fcc8045e7fa4d0a5ccffa))
+* **patch:** update dependency prek to v0.5.11 ([#102](https://github.com/cloudpunks/keycloak-theme/issues/102)) ([3ca62e6](https://github.com/cloudpunks/keycloak-theme/commit/3ca62e6372e30b3cb7af5740f797cb75a67d9eea))
+* **patch:** update dependency prek to v0.5.12 ([#122](https://github.com/cloudpunks/keycloak-theme/issues/122)) ([2e5a7fc](https://github.com/cloudpunks/keycloak-theme/commit/2e5a7fc3bdf0548513d87a422d03e114f347a60f))
+* **patch:** update dependency tailwind-merge to v3.7.1 ([#107](https://github.com/cloudpunks/keycloak-theme/issues/107)) ([120bfe8](https://github.com/cloudpunks/keycloak-theme/commit/120bfe8371c8b91e9e1188e27505ec8b226763bf))
+* **patch:** update storybook monorepo to v10.6.8 ([#109](https://github.com/cloudpunks/keycloak-theme/issues/109)) ([3f7ec93](https://github.com/cloudpunks/keycloak-theme/commit/3f7ec93372efdc71c01e80e45ef99fc4d389ce9e))
+* **patch:** update storybook monorepo to v10.6.9 ([#118](https://github.com/cloudpunks/keycloak-theme/issues/118)) ([10da332](https://github.com/cloudpunks/keycloak-theme/commit/10da332eeeb1c1671054327f7ed98f855b1977a0))
+
 ## [2.2.0](https://github.com/cloudpunks/keycloak-theme/compare/v2.1.0...v2.2.0) (2026-11-16)
 
 * automated release update [skip ci] ([df12f34](https://github.com/cloudpunks/keycloak-theme/commit/df12f34b25d3308520d793ce31d1d80d208dde5e))
