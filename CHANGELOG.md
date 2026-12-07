@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.4.0](https://github.com/cloudpunks/keycloak-theme/compare/v2.3.0...v2.4.0) (2026-12-07)
+
+* automated release update [skip ci] ([a7890de](https://github.com/cloudpunks/keycloak-theme/commit/a7890deb97cb7b4e64dbe2b54d0709f1266390fa))
+
+### Features
+
+* **minor:** update dependency eslint to v10.16.0 ([#127](https://github.com/cloudpunks/keycloak-theme/issues/127)) ([2972ca4](https://github.com/cloudpunks/keycloak-theme/commit/2972ca4c1e29d6db5f7cd4f221382858d508d986))
+* **minor:** update dependency lucide-react to v1.82.0 ([#126](https://github.com/cloudpunks/keycloak-theme/issues/126)) ([1edc67c](https://github.com/cloudpunks/keycloak-theme/commit/1edc67caa2e2b6722aa7cae937e4c23f17df64b1))
+
 ## [2.3.0](https://github.com/cloudpunks/keycloak-theme/compare/v2.2.0...v2.3.0) (2026-11-30)
 
 * automated release update [skip ci] ([a652021](https://github.com/cloudpunks/keycloak-theme/commit/a65202159f27b4c31ffdce941c1acf120ec5f860))
