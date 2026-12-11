@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t,t as n}from"./KcPageStory-6wsQkzXn.js";var r,i,a,o;function s(){return(s=e((()=>{t(),{KcPageStory:r}=n({pageId:`login-recovery-authn-code-input.ftl`}),i={title:`login/login-recovery-authn-code-input.ftl`,component:r},a={},o=[`Default`]})))()}s();export{a as Default,o as __namedExportsOrder,i as default};
