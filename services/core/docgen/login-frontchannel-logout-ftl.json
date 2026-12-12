@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-frontchannel-logout-ftl": {
+      "id": "login-frontchannel-logout-ftl",
+      "path": "./src/login/pages/frontchannel-logout/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/frontchannel-logout/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/frontchannel-logout/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/frontchannel-logout/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"frontchannel-logout.ftl\" });\n\nconst meta = {\n    title: \"login/frontchannel-logout.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\n\nexport const WithoutRedirectUrl: Story = {\n    args: {\n        kcContext: {\n            logout: {\n                clients: []\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

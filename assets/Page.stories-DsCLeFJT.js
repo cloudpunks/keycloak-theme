@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t,t as n}from"./KcPageStory-DaWErGAe.js";var r,i,a,o;function s(){return(s=e((()=>{t(),{KcPageStory:r}=n({pageId:`login-idp-link-confirm-override.ftl`}),i={title:`login/login-idp-link-confirm-override.ftl`,component:r},a={},o=[`Default`]})))()}s();export{a as Default,o as __namedExportsOrder,i as default};

@@ -1,0 +1,55 @@
+{
+  "components": {
+    "login-login-recovery-authn-code-config-ftl": {
+      "id": "login-login-recovery-authn-code-config-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-recovery-authn-code-config/Page.stories.tsx",
+      "stories": {
+        "login-login-recovery-authn-code-config-ftl--default": {
+          "id": "login-login-recovery-authn-code-config-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-login-recovery-authn-code-config-ftl--with-error-during-code-generation": {
+          "id": "login-login-recovery-authn-code-config-ftl--with-error-during-code-generation",
+          "name": "With Error During Code Generation",
+          "snippet": "const WithErrorDuringCodeGeneration = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        message: {\n            summary:\n                \"An error occurred during recovery code generation. Please try again.\",\n            type: \"error\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithErrorDuringCodeGeneration = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        message: {\n            summary:\n                \"An error occurred during recovery code generation. Please try again.\",\n            type: \"error\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithErrorDuringCodeGeneration:\n- Purpose: Tests when an error occurs while generating recovery authentication codes.\n- Scenario: The component renders an error message to inform the user of the failure during code generation.\n- Key Aspect: Ensures that error messages are properly displayed when recovery code generation fails."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

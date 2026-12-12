@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-login-recovery-authn-code-config-ftl": {
+      "id": "login-login-recovery-authn-code-config-ftl",
+      "path": "./src/login/pages/login-recovery-authn-code-config/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/login-recovery-authn-code-config/Page.stories.tsx: (18:0)\n> 18 | const meta = {\n     | ^\n\n./src/login/pages/login-recovery-authn-code-config/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/login-recovery-authn-code-config/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({\n    pageId: \"login-recovery-authn-code-config.ftl\"\n});\n\nconst meta = {\n    title: \"login/login-recovery-authn-code-config.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\n/**\n * WithErrorDuringCodeGeneration:\n * - Purpose: Tests when an error occurs while generating recovery authentication codes.\n * - Scenario: The component renders an error message to inform the user of the failure during code generation.\n * - Key Aspect: Ensures that error messages are properly displayed when recovery code generation fails.\n */\nexport const WithErrorDuringCodeGeneration: Story = {\n    args: {\n        kcContext: {\n            url: {\n                loginAction: \"/mock-login-action\"\n            },\n            message: {\n                summary:\n                    \"An error occurred during recovery code generation. Please try again.\",\n                type: \"error\"\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

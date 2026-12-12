@@ -1,0 +1,350 @@
+{
+  "components": {
+    "login-register-ftl": {
+      "id": "login-register-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/register/Page.stories.tsx",
+      "stories": {
+        "login-register-ftl--default": {
+          "id": "login-register-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-register-ftl--with-email-already-exists": {
+          "id": "login-register-ftl--with-email-already-exists",
+          "name": "With Email Already Exists",
+          "snippet": "const WithEmailAlreadyExists = () => (\n  <KcPageStory\n    kcContext={{\n        profile: {\n            attributesByName: {\n                username: {\n                    value: \"johndoe\",\n                },\n                email: {\n                    value: \"jhon.doe@gmail.com\"\n                },\n                firstName: {\n                    value: \"John\"\n                },\n                lastName: {\n                    value: \"Doe\"\n                }\n            }\n        },\n        messagesPerField: {\n            // NOTE: The other functions of messagesPerField are derived from get() and\n            // existsError() so they are the only ones that need to mock.\n            existsError: (fieldName: string, ...otherFieldNames: string[]) =>\n                [fieldName, ...otherFieldNames].includes(\"email\"),\n            get: (fieldName: string) =>\n                fieldName === \"email\" ? \"Email already exists.\" : undefined\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithEmailAlreadyExists = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        profile: {\n            attributesByName: {\n                username: {\n                    value: \"johndoe\",\n                },\n                email: {\n                    value: \"jhon.doe@gmail.com\"\n                },\n                firstName: {\n                    value: \"John\"\n                },\n                lastName: {\n                    value: \"Doe\"\n                }\n            }\n        },\n        messagesPerField: {\n            // NOTE: The other functions of messagesPerField are derived from get() and\n            // existsError() so they are the only ones that need to mock.\n            existsError: (fieldName: string, ...otherFieldNames: string[]) =>\n                [fieldName, ...otherFieldNames].includes(\"email\"),\n            get: (fieldName: string) =>\n                fieldName === \"email\" ? \"Email already exists.\" : undefined\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-register-ftl--with-restricted-to-mit-students": {
+          "id": "login-register-ftl--with-restricted-to-mit-students",
+          "name": "With Restricted To MIT Students",
+          "snippet": "const WithRestrictedToMITStudents = () => (\n  <KcPageStory\n    kcContext={{\n        profile: {\n            attributesByName: {\n                email: {\n                    validators: {\n                        pattern: {\n                            pattern:\n                                \"^[^@]+@([^.]+\\\\.)*((mit\\\\.edu)|(berkeley\\\\.edu))$\",\n                            \"error-message\":\n                                \"${profile.attributes.email.pattern.error}\"\n                        }\n                    },\n                    annotations: {\n                        inputHelperTextBefore:\n                            \"${profile.attributes.email.inputHelperTextBefore}\"\n                    }\n                }\n            }\n        },\n        \"x-keycloakify\": {\n            messages: {\n                \"profile.attributes.email.inputHelperTextBefore\":\n                    \"Please use your MIT or Berkeley email.\",\n                \"profile.attributes.email.pattern.error\":\n                    \"This is not an MIT (<strong>@mit.edu</strong>) nor a Berkeley (<strong>@berkeley.edu</strong>) email.\"\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithRestrictedToMITStudents = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        profile: {\n            attributesByName: {\n                email: {\n                    validators: {\n                        pattern: {\n                            pattern:\n                                \"^[^@]+@([^.]+\\\\.)*((mit\\\\.edu)|(berkeley\\\\.edu))$\",\n                            \"error-message\":\n                                \"${profile.attributes.email.pattern.error}\"\n                        }\n                    },\n                    annotations: {\n                        inputHelperTextBefore:\n                            \"${profile.attributes.email.inputHelperTextBefore}\"\n                    }\n                }\n            }\n        },\n        \"x-keycloakify\": {\n            messages: {\n                \"profile.attributes.email.inputHelperTextBefore\":\n                    \"Please use your MIT or Berkeley email.\",\n                \"profile.attributes.email.pattern.error\":\n                    \"This is not an MIT (<strong>@mit.edu</strong>) nor a Berkeley (<strong>@berkeley.edu</strong>) email.\"\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-register-ftl--with-favorite-pet": {
+          "id": "login-register-ftl--with-favorite-pet",
+          "name": "With Favorite Pet",
+          "snippet": "const WithFavoritePet = () => (\n  <KcPageStory\n    kcContext={{\n        profile: {\n            attributesByName: {\n                favoritePet: {\n                    name: \"favorite-pet\",\n                    displayName: \"${profile.attributes.favoritePet}\",\n                    validators: {\n                        options: {\n                            options: [\"cat\", \"dog\", \"fish\"]\n                        }\n                    },\n                    annotations: {\n                        inputOptionLabelsI18nPrefix:\n                            \"profile.attributes.favoritePet.options\"\n                    },\n                    required: false,\n                    readOnly: false\n                } satisfies Attribute\n            }\n        },\n        \"x-keycloakify\": {\n            messages: {\n                \"profile.attributes.favoritePet\": \"Favorite Pet\",\n                \"profile.attributes.favoritePet.options.cat\": \"Fluffy Cat\",\n                \"profile.attributes.favoritePet.options.dog\": \"Loyal Dog\",\n                \"profile.attributes.favoritePet.options.fish\": \"Peaceful Fish\"\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithFavoritePet = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        profile: {\n            attributesByName: {\n                favoritePet: {\n                    name: \"favorite-pet\",\n                    displayName: \"${profile.attributes.favoritePet}\",\n                    validators: {\n                        options: {\n                            options: [\"cat\", \"dog\", \"fish\"]\n                        }\n                    },\n                    annotations: {\n                        inputOptionLabelsI18nPrefix:\n                            \"profile.attributes.favoritePet.options\"\n                    },\n                    required: false,\n                    readOnly: false\n                } satisfies Attribute\n            }\n        },\n        \"x-keycloakify\": {\n            messages: {\n                \"profile.attributes.favoritePet\": \"Favorite Pet\",\n                \"profile.attributes.favoritePet.options.cat\": \"Fluffy Cat\",\n                \"profile.attributes.favoritePet.options.dog\": \"Loyal Dog\",\n                \"profile.attributes.favoritePet.options.fish\": \"Peaceful Fish\"\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Attribute` could not be resolved statically."
+        },
+        "login-register-ftl--with-newsletter": {
+          "id": "login-register-ftl--with-newsletter",
+          "name": "With Newsletter",
+          "snippet": "const WithNewsletter = () => (\n  <KcPageStory\n    kcContext={{\n        profile: {\n            attributesByName: {\n                newsletter: {\n                    name: \"newsletter\",\n                    displayName: \"Sign up to the newsletter\",\n                    validators: {\n                        options: {\n                            options: [\"yes\"]\n                        }\n                    },\n                    annotations: {\n                        inputOptionLabels: {\n                            yes: \"I want my email inbox filled with spam\"\n                        },\n                        inputType: \"multiselect-checkboxes\"\n                    },\n                    required: false,\n                    readOnly: false\n                } satisfies Attribute\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithNewsletter = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        profile: {\n            attributesByName: {\n                newsletter: {\n                    name: \"newsletter\",\n                    displayName: \"Sign up to the newsletter\",\n                    validators: {\n                        options: {\n                            options: [\"yes\"]\n                        }\n                    },\n                    annotations: {\n                        inputOptionLabels: {\n                            yes: \"I want my email inbox filled with spam\"\n                        },\n                        inputType: \"multiselect-checkboxes\"\n                    },\n                    required: false,\n                    readOnly: false\n                } satisfies Attribute\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Attribute` could not be resolved statically."
+        },
+        "login-register-ftl--with-email-as-username": {
+          "id": "login-register-ftl--with-email-as-username",
+          "name": "With Email As Username",
+          "snippet": "const WithEmailAsUsername = () => (\n  <KcPageStory\n    kcContext={{\n        realm: {\n            registrationEmailAsUsername: true\n        },\n        profile: {\n            attributesByName: {\n                username: undefined\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithEmailAsUsername = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        realm: {\n            registrationEmailAsUsername: true\n        },\n        profile: {\n            attributesByName: {\n                username: undefined\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-register-ftl--with-recaptcha": {
+          "id": "login-register-ftl--with-recaptcha",
+          "name": "With Recaptcha",
+          "snippet": "const WithRecaptcha = () => (\n  <KcPageStory\n    kcContext={{\n        scripts: [\"https://www.google.com/recaptcha/api.js?hl=en\"],\n        recaptchaRequired: true,\n        recaptchaSiteKey: \"6LfQHvApAAAAAE73SYTd5vS0lB1Xr7zdiQ-6iBVa\"\n    }}\n  />\n);",
+          "template": [
+            "const WithRecaptcha = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        scripts: [\"https://www.google.com/recaptcha/api.js?hl=en\"],\n        recaptchaRequired: true,\n        recaptchaSiteKey: \"6LfQHvApAAAAAE73SYTd5vS0lB1Xr7zdiQ-6iBVa\"\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-register-ftl--with-recaptcha-french": {
+          "id": "login-register-ftl--with-recaptcha-french",
+          "name": "With Recaptcha French",
+          "snippet": "const WithRecaptchaFrench = () => (\n  <KcPageStory\n    kcContext={{\n        locale: {\n            currentLanguageTag: \"fr\"\n        },\n        scripts: [\"https://www.google.com/recaptcha/api.js?hl=fr\"],\n        recaptchaRequired: true,\n        recaptchaSiteKey: \"6LfQHvApAAAAAE73SYTd5vS0lB1Xr7zdiQ-6iBVa\"\n    }}\n  />\n);",
+          "template": [
+            "const WithRecaptchaFrench = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        locale: {\n            currentLanguageTag: \"fr\"\n        },\n        scripts: [\"https://www.google.com/recaptcha/api.js?hl=fr\"],\n        recaptchaRequired: true,\n        recaptchaSiteKey: \"6LfQHvApAAAAAE73SYTd5vS0lB1Xr7zdiQ-6iBVa\"\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-register-ftl--with-password-min-length-8": {
+          "id": "login-register-ftl--with-password-min-length-8",
+          "name": "With Password Min Length 8",
+          "snippet": "const WithPasswordMinLength8 = () => (\n  <KcPageStory\n    kcContext={{\n        passwordPolicies: {\n            length: 8\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithPasswordMinLength8 = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        passwordPolicies: {\n            length: 8\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-register-ftl--with-terms-acceptance": {
+          "id": "login-register-ftl--with-terms-acceptance",
+          "name": "With Terms Acceptance",
+          "snippet": "const WithTermsAcceptance = () => (\n  <KcPageStory\n    kcContext={{\n        termsAcceptanceRequired: true,\n        \"x-keycloakify\": {\n            messages: {\n                termsText:\n                    \"<a href='https://example.com/terms'>Service Terms of Use</a>\"\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithTermsAcceptance = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        termsAcceptanceRequired: true,\n        \"x-keycloakify\": {\n            messages: {\n                termsText:\n                    \"<a href='https://example.com/terms'>Service Terms of Use</a>\"\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-register-ftl--with-terms-not-accepted": {
+          "id": "login-register-ftl--with-terms-not-accepted",
+          "name": "With Terms Not Accepted",
+          "snippet": "const WithTermsNotAccepted = () => <KcPageStory\n    kcContext={{\n        termsAcceptanceRequired: true,\n        messagesPerField: {\n            existsError: (fieldName: string) => fieldName === \"termsAccepted\",\n            get: (fieldName: string) =>\n                fieldName === \"termsAccepted\"\n                    ? \"You must accept the terms.\"\n                    : undefined\n        }\n    }}\n/>;",
+          "template": [
+            "const WithTermsNotAccepted = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    kcContext={{\n        termsAcceptanceRequired: true,\n        messagesPerField: {\n            existsError: (fieldName: string) => fieldName === \"termsAccepted\",\n            get: (fieldName: string) =>\n                fieldName === \"termsAccepted\"\n                    ? \"You must accept the terms.\"\n                    : undefined\n        }\n    }}\n/>;"
+          ]
+        },
+        "login-register-ftl--with-field-errors": {
+          "id": "login-register-ftl--with-field-errors",
+          "name": "With Field Errors",
+          "snippet": "const WithFieldErrors = () => (\n  <KcPageStory\n    kcContext={{\n        profile: {\n            attributesByName: {\n                username: { value: \"\" },\n                email: { value: \"invalid-email\" }\n            }\n        },\n        messagesPerField: {\n            existsError: (fieldName: string) =>\n                [\"username\", \"email\"].includes(fieldName),\n            get: (fieldName: string) => {\n                if (fieldName === \"username\") return \"Username is required.\";\n                if (fieldName === \"email\") return \"Invalid email format.\";\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithFieldErrors = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        profile: {\n            attributesByName: {\n                username: { value: \"\" },\n                email: { value: \"invalid-email\" }\n            }\n        },\n        messagesPerField: {\n            existsError: (fieldName: string) =>\n                [\"username\", \"email\"].includes(fieldName),\n            get: (fieldName: string) => {\n                if (fieldName === \"username\") return \"Username is required.\";\n                if (fieldName === \"email\") return \"Invalid email format.\";\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-register-ftl--with-read-only-fields": {
+          "id": "login-register-ftl--with-read-only-fields",
+          "name": "With Read Only Fields",
+          "snippet": "const WithReadOnlyFields = () => (\n  <KcPageStory\n    kcContext={{\n        profile: {\n            attributesByName: {\n                username: { value: \"johndoe\", readOnly: true },\n                email: { value: \"jhon.doe@gmail.com\", readOnly: false }\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithReadOnlyFields = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        profile: {\n            attributesByName: {\n                username: { value: \"johndoe\", readOnly: true },\n                email: { value: \"jhon.doe@gmail.com\", readOnly: false }\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-register-ftl--with-auto-generated-username": {
+          "id": "login-register-ftl--with-auto-generated-username",
+          "name": "With Auto Generated Username",
+          "snippet": "const WithAutoGeneratedUsername = () => (\n  <KcPageStory\n    kcContext={{\n        profile: {\n            attributesByName: {\n                username: { value: \"autogenerated_username\" }\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithAutoGeneratedUsername = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        profile: {\n            attributesByName: {\n                username: { value: \"autogenerated_username\" }\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,129 @@
+{
+  "components": {
+    "login-error-ftl": {
+      "id": "login-error-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/error/Page.stories.tsx",
+      "stories": {
+        "login-error-ftl--default": {
+          "id": "login-error-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-error-ftl--with-another-message": {
+          "id": "login-error-ftl--with-another-message",
+          "name": "With Another Message",
+          "snippet": "const WithAnotherMessage = () => (\n  <KcPageStory\n    kcContext={{\n        message: { summary: \"With another error message\" }\n    }}\n  />\n);",
+          "template": [
+            "const WithAnotherMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        message: { summary: \"With another error message\" }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-error-ftl--with-html-error-message": {
+          "id": "login-error-ftl--with-html-error-message",
+          "name": "With Html Error Message",
+          "snippet": "const WithHtmlErrorMessage = () => (\n  <KcPageStory\n    kcContext={{\n        message: {\n            summary:\n                \"<strong>Error:</strong> Something went wrong. <a href='https://example.com'>Go back</a>\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithHtmlErrorMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        message: {\n            summary:\n                \"<strong>Error:</strong> Something went wrong. <a href='https://example.com'>Go back</a>\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-error-ftl--french-error": {
+          "id": "login-error-ftl--french-error",
+          "name": "French Error",
+          "snippet": "const FrenchError = () => (\n  <KcPageStory\n    kcContext={{\n        locale: { currentLanguageTag: \"fr\" },\n        message: { summary: \"Une erreur s'est produite\" }\n    }}\n  />\n);",
+          "template": [
+            "const FrenchError = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        locale: { currentLanguageTag: \"fr\" },\n        message: { summary: \"Une erreur s'est produite\" }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-error-ftl--with-skip-link": {
+          "id": "login-error-ftl--with-skip-link",
+          "name": "With Skip Link",
+          "snippet": "const WithSkipLink = () => (\n  <KcPageStory\n    kcContext={{\n        message: { summary: \"An error occurred\" },\n        skipLink: true,\n        client: {\n            baseUrl: \"https://example.com\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithSkipLink = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        message: { summary: \"An error occurred\" },\n        skipLink: true,\n        client: {\n            baseUrl: \"https://example.com\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

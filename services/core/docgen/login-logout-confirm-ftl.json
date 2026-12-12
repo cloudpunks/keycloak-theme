@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-logout-confirm-ftl": {
+      "id": "login-logout-confirm-ftl",
+      "path": "./src/login/pages/logout-confirm/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/logout-confirm/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/logout-confirm/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/logout-confirm/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"logout-confirm.ftl\" });\n\nconst meta = {\n    title: \"login/logout-confirm.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\n/**\n * WithCustomLogoutMessage:\n * - Purpose: Tests when a custom message is displayed for the logout confirmation.\n * - Scenario: The component renders with a custom logout confirmation message instead of the default one.\n * - Key Aspect: Ensures the custom logout message is displayed correctly.\n */\nexport const WithCustomLogoutMessage: Story = {\n    args: {\n        kcContext: {\n            url: {\n                logoutConfirmAction: \"/mock-logout-action\"\n            },\n            client: {\n                baseUrl: \"/mock-client-url\"\n            },\n            logoutConfirm: {\n                code: \"mock-session-code\",\n                skipLink: false\n            },\n            message: {\n                summary: \"Are you sure you want to log out from all sessions?\",\n                type: \"warning\"\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

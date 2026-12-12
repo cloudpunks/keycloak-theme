@@ -1,0 +1,81 @@
+{
+  "components": {
+    "login-login-oauth2-device-verify-user-code-ftl": {
+      "id": "login-login-oauth2-device-verify-user-code-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-oauth2-device-verify-user-code/Page.stories.tsx",
+      "stories": {
+        "login-login-oauth2-device-verify-user-code-ftl--default": {
+          "id": "login-login-oauth2-device-verify-user-code-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-login-oauth2-device-verify-user-code-ftl--with-error-message": {
+          "id": "login-login-oauth2-device-verify-user-code-ftl--with-error-message",
+          "name": "With Error Message",
+          "snippet": "const WithErrorMessage = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            oauth2DeviceVerificationAction: \"/mock-oauth2-device-verification\"\n        },\n        message: {\n            summary: \"The user code you entered is invalid. Please try again.\",\n            type: \"error\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithErrorMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            oauth2DeviceVerificationAction: \"/mock-oauth2-device-verification\"\n        },\n        message: {\n            summary: \"The user code you entered is invalid. Please try again.\",\n            type: \"error\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithErrorMessage:\n- Purpose: Tests when there is an error with the OAuth2 device user code entry.\n- Scenario: The component renders with an error message displayed to the user.\n- Key Aspect: Ensures the error message is properly shown when the user enters an invalid code."
+        },
+        "login-login-oauth2-device-verify-user-code-ftl--with-empty-input-field": {
+          "id": "login-login-oauth2-device-verify-user-code-ftl--with-empty-input-field",
+          "name": "With Empty Input Field",
+          "snippet": "const WithEmptyInputField = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            oauth2DeviceVerificationAction: \"/mock-oauth2-device-verification\"\n        },\n        message: {\n            summary: \"User code cannot be empty. Please enter a valid code.\",\n            type: \"error\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithEmptyInputField = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            oauth2DeviceVerificationAction: \"/mock-oauth2-device-verification\"\n        },\n        message: {\n            summary: \"User code cannot be empty. Please enter a valid code.\",\n            type: \"error\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithEmptyInputField:\n- Purpose: Tests when the user code field is left empty.\n- Scenario: The component renders the form, and the user tries to submit without entering any code.\n- Key Aspect: Ensures the form displays validation errors when the field is left empty."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-webauthn-register-ftl": {
+      "id": "login-webauthn-register-ftl",
+      "path": "./src/login/pages/webauthn-register/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/webauthn-register/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/webauthn-register/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/webauthn-register/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"webauthn-register.ftl\" });\n\nconst meta = {\n    title: \"login/webauthn-register.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\n\n/**\n * WithRetryAvailable:\n * - Purpose: Tests when the user is allowed to retry WebAuthn registration after a failure.\n * - Scenario: The component renders the form with a retry option.\n * - Key Aspect: Ensures the retry functionality is available and the form allows the user to retry.\n */\nexport const WithRetryAvailable: Story = {\n    args: {\n        kcContext: {\n            url: {\n                loginAction: \"/mock-login-action\"\n            },\n            isSetRetry: true,\n            isAppInitiatedAction: false\n        }\n    }\n};\n\n/**\n * WithErrorDuringRegistration:\n * - Purpose: Tests when an error occurs during WebAuthn registration.\n * - Scenario: The component displays an error message related to WebAuthn registration failure.\n * - Key Aspect: Ensures the error message is displayed correctly, informing the user of the registration failure.\n */\nexport const WithErrorDuringRegistration: Story = {\n    args: {\n        kcContext: {\n            url: {\n                loginAction: \"/mock-login-action\"\n            },\n            isSetRetry: false,\n            isAppInitiatedAction: false,\n            message: {\n                summary:\n                    \"An error occurred during WebAuthn registration. Please try again.\",\n                type: \"error\"\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

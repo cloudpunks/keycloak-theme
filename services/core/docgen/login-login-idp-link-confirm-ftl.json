@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-login-idp-link-confirm-ftl": {
+      "id": "login-login-idp-link-confirm-ftl",
+      "path": "./src/login/pages/login-idp-link-confirm/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/login-idp-link-confirm/Page.stories.tsx: (24:0)\n> 24 | const meta = {\n     | ^\n\n./src/login/pages/login-idp-link-confirm/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/login-idp-link-confirm/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\n// Mock kcContext to avoid the TS2304 error\nconst mockKcContext = {\n    url: {\n        loginAction: \"/login-action\"\n    },\n    idpAlias: \"mockIdpAlias\"\n};\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"login-idp-link-confirm.ftl\" });\n\nconst meta = {\n    title: \"login/login-idp-link-confirm.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\n/**\n * Default:\n * - Purpose: Tests standard behavior with mock data.\n * - Scenario: The component renders with a mocked identity provider alias (`mockIdpAlias`) and a login action URL (`/login-action`).\n * - Key Aspect: Ensures the default behavior of the component with standard values for kcContext.\n */\nexport const Default: Story = {\n    args: {\n        kcContext: mockKcContext\n    }\n};\n\n\n/**\n * WithFormSubmissionError:\n * - Purpose: Tests how the component handles form submission errors.\n * - Scenario: Simulates a form submission error by setting the login action URL to `/error` and displays an error message.\n * - Key Aspect: Verifies that the component can display error messages during form submission failure, ensuring proper error handling.\n */\nexport const WithFormSubmissionError: Story = {\n    args: {\n        kcContext: {\n            ...mockKcContext,\n            url: {\n                loginAction: \"/error\"\n            },\n            message: {\n                type: \"error\",\n                summary: \"An error occurred during form submission.\"\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

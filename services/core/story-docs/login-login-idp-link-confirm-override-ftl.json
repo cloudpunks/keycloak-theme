@@ -1,0 +1,29 @@
+{
+  "components": {
+    "login-login-idp-link-confirm-override-ftl": {
+      "id": "login-login-idp-link-confirm-override-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-idp-link-confirm-override/Page.stories.tsx",
+      "stories": {
+        "login-login-idp-link-confirm-override-ftl--default": {
+          "id": "login-login-idp-link-confirm-override-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "login-login-passkeys-conditional-authenticate-ftl": {
+      "id": "login-login-passkeys-conditional-authenticate-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-passkeys-conditional-authenticate/Page.stories.tsx",
+      "stories": {
+        "login-login-passkeys-conditional-authenticate-ftl--default": {
+          "id": "login-login-passkeys-conditional-authenticate-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

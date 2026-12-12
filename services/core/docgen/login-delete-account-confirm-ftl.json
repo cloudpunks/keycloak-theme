@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-delete-account-confirm-ftl": {
+      "id": "login-delete-account-confirm-ftl",
+      "path": "./src/login/pages/delete-account-confirm/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/delete-account-confirm/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/delete-account-confirm/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/delete-account-confirm/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"delete-account-confirm.ftl\" });\n\nconst meta = {\n    title: \"login/delete-account-confirm.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\nexport const WithAIAFlow: Story = {\n    args: {\n        kcContext: {\n            triggered_from_aia: true,\n            url: { loginAction: \"/login-action\" }\n        }\n    }\n};\nexport const WithoutAIAFlow: Story = {\n    args: {\n        kcContext: {\n            triggered_from_aia: false,\n            url: { loginAction: \"/login-action\" }\n        }\n    }\n};\nexport const WithCustomButtonStyle: Story = {\n    args: {\n        kcContext: {\n            triggered_from_aia: true,\n            url: { loginAction: \"/login-action\" }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "components": {
+    "login-login-idp-link-email-ftl": {
+      "id": "login-login-idp-link-email-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-idp-link-email/Page.stories.tsx",
+      "stories": {
+        "login-login-idp-link-email-ftl--default": {
+          "id": "login-login-idp-link-email-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/login-action\"\n        },\n        idpAlias: \"mockIdpAlias\",\n        brokerContext: {\n            username: \"mockUser\"\n        },\n        realm: {\n            displayName: \"MockRealm\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/login-action\"\n        },\n        idpAlias: \"mockIdpAlias\",\n        brokerContext: {\n            username: \"mockUser\"\n        },\n        realm: {\n            displayName: \"MockRealm\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Default:\n- Purpose: Tests the default behavior with mock data.\n- Scenario: The component renders with a mocked identity provider alias (`mockIdpAlias`), a default broker username (`mockUser`), and a default realm name (`MockRealm`).\n- Key Aspect: Ensures the default behavior of the component with typical kcContext values."
+        },
+        "login-login-idp-link-email-ftl--with-idp-alias": {
+          "id": "login-login-idp-link-email-ftl--with-idp-alias",
+          "name": "With Idp Alias",
+          "snippet": "const WithIdpAlias = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/login-action\"\n        },\n        idpAlias: \"Google\",\n        brokerContext: {\n            username: \"john.doe\"\n        },\n        realm: {\n            displayName: \"MyRealm\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithIdpAlias = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/login-action\"\n        },\n        idpAlias: \"Google\",\n        brokerContext: {\n            username: \"john.doe\"\n        },\n        realm: {\n            displayName: \"MyRealm\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithIdpAlias:\n- Purpose: Tests behavior when the idpAlias is set to \"Google\".\n- Scenario: Simulates the component being used with a Google identity provider, showing the username \"john.doe\" and realm \"MyRealm\".\n- Key Aspect: Ensures the correct identity provider alias (\"Google\") and broker context (user info) are displayed in the email linking instructions."
+        },
+        "login-login-idp-link-email-ftl--with-custom-realm-display-name": {
+          "id": "login-login-idp-link-email-ftl--with-custom-realm-display-name",
+          "name": "With Custom Realm Display Name",
+          "snippet": "const WithCustomRealmDisplayName = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/login-action\"\n        },\n        idpAlias: \"Facebook\",\n        brokerContext: {\n            username: \"jane.doe\"\n        },\n        realm: {\n            displayName: \"CUSTOM REALM DISPLAY NAME\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithCustomRealmDisplayName = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/login-action\"\n        },\n        idpAlias: \"Facebook\",\n        brokerContext: {\n            username: \"jane.doe\"\n        },\n        realm: {\n            displayName: \"CUSTOM REALM DISPLAY NAME\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithCustomRealmDisplayName:\n- Purpose: Tests behavior when the realm display name is customized.\n- Scenario: Simulates the component with a Facebook identity provider, a broker username \"jane.doe\", and a custom realm name \"CustomRealm\".\n- Key Aspect: Ensures that custom realm display names are rendered correctly alongside the idpAlias and broker context."
+        },
+        "login-login-idp-link-email-ftl--with-form-submission-error": {
+          "id": "login-login-idp-link-email-ftl--with-form-submission-error",
+          "name": "With Form Submission Error",
+          "snippet": "const WithFormSubmissionError = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/error\"\n        },\n        idpAlias: \"mockIdpAlias\",\n        brokerContext: {\n            username: \"mockUser\"\n        },\n        realm: {\n            displayName: \"MockRealm\"\n        },\n        message: {\n            type: \"error\",\n            summary: \"An error occurred during form submission.\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithFormSubmissionError = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/error\"\n        },\n        idpAlias: \"mockIdpAlias\",\n        brokerContext: {\n            username: \"mockUser\"\n        },\n        realm: {\n            displayName: \"MockRealm\"\n        },\n        message: {\n            type: \"error\",\n            summary: \"An error occurred during form submission.\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithFormSubmissionError:\n- Purpose: Tests how the component handles form submission errors.\n- Scenario: Simulates a form submission error by setting the login action URL to `/error` and displays an error message.\n- Key Aspect: Verifies that the component can display error messages during form submission failure, ensuring proper error handling."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

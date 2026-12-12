@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-login-oauth2-device-verify-user-code-ftl": {
+      "id": "login-login-oauth2-device-verify-user-code-ftl",
+      "path": "./src/login/pages/login-oauth2-device-verify-user-code/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/login-oauth2-device-verify-user-code/Page.stories.tsx: (18:0)\n> 18 | const meta = {\n     | ^\n\n./src/login/pages/login-oauth2-device-verify-user-code/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/login-oauth2-device-verify-user-code/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({\n    pageId: \"login-oauth2-device-verify-user-code.ftl\"\n});\n\nconst meta = {\n    title: \"login/login-oauth2-device-verify-user-code.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\n/**\n * WithErrorMessage:\n * - Purpose: Tests when there is an error with the OAuth2 device user code entry.\n * - Scenario: The component renders with an error message displayed to the user.\n * - Key Aspect: Ensures the error message is properly shown when the user enters an invalid code.\n */\nexport const WithErrorMessage: Story = {\n    args: {\n        kcContext: {\n            url: {\n                oauth2DeviceVerificationAction: \"/mock-oauth2-device-verification\"\n            },\n            message: {\n                summary: \"The user code you entered is invalid. Please try again.\",\n                type: \"error\"\n            }\n        }\n    }\n};\n\n/**\n * WithEmptyInputField:\n * - Purpose: Tests when the user code field is left empty.\n * - Scenario: The component renders the form, and the user tries to submit without entering any code.\n * - Key Aspect: Ensures the form displays validation errors when the field is left empty.\n */\nexport const WithEmptyInputField: Story = {\n    args: {\n        kcContext: {\n            url: {\n                oauth2DeviceVerificationAction: \"/mock-oauth2-device-verification\"\n            },\n            message: {\n                summary: \"User code cannot be empty. Please enter a valid code.\",\n                type: \"error\"\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

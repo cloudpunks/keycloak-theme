@@ -1,0 +1,55 @@
+{
+  "components": {
+    "login-login-x509-info-ftl": {
+      "id": "login-login-x509-info-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-x509-info/Page.stories.tsx",
+      "stories": {
+        "login-login-x509-info-ftl--default": {
+          "id": "login-login-x509-info-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-login-x509-info-ftl--without-user-enabled": {
+          "id": "login-login-x509-info-ftl--without-user-enabled",
+          "name": "Without User Enabled",
+          "snippet": "const WithoutUserEnabled = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        x509: {\n            formData: {\n                subjectDN: \"CN=John Doe, OU=Example Org, O=Example Inc, C=US\",\n                username: \"johndoe\",\n                isUserEnabled: false // User not enabled for login\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithoutUserEnabled = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        x509: {\n            formData: {\n                subjectDN: \"CN=John Doe, OU=Example Org, O=Example Inc, C=US\",\n                username: \"johndoe\",\n                isUserEnabled: false // User not enabled for login\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithoutUserEnabled:\n- Purpose: Tests when the user is not enabled to log in via x509.\n- Scenario: The component renders the certificate details but does not provide the option to log in or cancel.\n- Key Aspect: Ensures that the login buttons are not displayed when the user is not enabled."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

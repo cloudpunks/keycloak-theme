@@ -1,0 +1,107 @@
+{
+  "components": {
+    "login-select-organization-ftl": {
+      "id": "login-select-organization-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/select-organization/Page.stories.tsx",
+      "stories": {
+        "login-select-organization-ftl--default": {
+          "id": "login-select-organization-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-select-organization-ftl--with-many-organizations": {
+          "id": "login-select-organization-ftl--with-many-organizations",
+          "name": "With Many Organizations",
+          "snippet": "const WithManyOrganizations = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        user: {\n            organizations: [\n                { alias: \"org1\", name: \"Organization 1\" },\n                { alias: \"org2\", name: \"Organization 2\" },\n                { alias: \"org3\", name: \"Organization 3\" },\n                { alias: \"org4\", name: \"Organization 4\" },\n                { alias: \"org5\", name: \"Organization 5\" },\n                { alias: \"org6\", name: \"Organization 6\" }\n            ]\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithManyOrganizations = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        user: {\n            organizations: [\n                { alias: \"org1\", name: \"Organization 1\" },\n                { alias: \"org2\", name: \"Organization 2\" },\n                { alias: \"org3\", name: \"Organization 3\" },\n                { alias: \"org4\", name: \"Organization 4\" },\n                { alias: \"org5\", name: \"Organization 5\" },\n                { alias: \"org6\", name: \"Organization 6\" }\n            ]\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithManyOrganizations:\n- Purpose: Tests when there are many organizations (more than 3), which triggers grid layout.\n- Scenario: The component renders organizations in a grid layout.\n- Key Aspect: Ensures that when there are more than 3 organizations, they are displayed in a grid."
+        },
+        "login-select-organization-ftl--with-few-organizations": {
+          "id": "login-select-organization-ftl--with-few-organizations",
+          "name": "With Few Organizations",
+          "snippet": "const WithFewOrganizations = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        user: {\n            organizations: [\n                { alias: \"org1\", name: \"Organization 1\" },\n                { alias: \"org2\", name: \"Organization 2\" },\n                { alias: \"org3\", name: \"Organization 3\" }\n            ]\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithFewOrganizations = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        user: {\n            organizations: [\n                { alias: \"org1\", name: \"Organization 1\" },\n                { alias: \"org2\", name: \"Organization 2\" },\n                { alias: \"org3\", name: \"Organization 3\" }\n            ]\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithFewOrganizations:\n- Purpose: Tests when there are few organizations (3 or less), which uses list layout.\n- Scenario: The component renders organizations in a list layout.\n- Key Aspect: Ensures that when there are 3 or fewer organizations, they are displayed in a list."
+        },
+        "login-select-organization-ftl--with-single-organization": {
+          "id": "login-select-organization-ftl--with-single-organization",
+          "name": "With Single Organization",
+          "snippet": "const WithSingleOrganization = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        user: {\n            organizations: [{ alias: \"org1\", name: \"My Organization\" }]\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithSingleOrganization = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        user: {\n            organizations: [{ alias: \"org1\", name: \"My Organization\" }]\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithSingleOrganization:\n- Purpose: Tests when there is only one organization available.\n- Scenario: The component renders a single organization button.\n- Key Aspect: Ensures that a single organization is displayed correctly."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

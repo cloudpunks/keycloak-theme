@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-login-x509-info-ftl": {
+      "id": "login-login-x509-info-ftl",
+      "path": "./src/login/pages/login-x509-info/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/login-x509-info/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/login-x509-info/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/login-x509-info/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"login-x509-info.ftl\" });\n\nconst meta = {\n    title: \"login/login-x509-info.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\n/**\n * WithoutUserEnabled:\n * - Purpose: Tests when the user is not enabled to log in via x509.\n * - Scenario: The component renders the certificate details but does not provide the option to log in or cancel.\n * - Key Aspect: Ensures that the login buttons are not displayed when the user is not enabled.\n */\nexport const WithoutUserEnabled: Story = {\n    args: {\n        kcContext: {\n            url: {\n                loginAction: \"/mock-login-action\"\n            },\n            x509: {\n                formData: {\n                    subjectDN: \"CN=John Doe, OU=Example Org, O=Example Inc, C=US\",\n                    username: \"johndoe\",\n                    isUserEnabled: false // User not enabled for login\n                }\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

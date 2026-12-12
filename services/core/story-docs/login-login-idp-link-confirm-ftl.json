@@ -1,0 +1,64 @@
+{
+  "components": {
+    "login-login-idp-link-confirm-ftl": {
+      "id": "login-login-idp-link-confirm-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-idp-link-confirm/Page.stories.tsx",
+      "stories": {
+        "login-login-idp-link-confirm-ftl--default": {
+          "id": "login-login-idp-link-confirm-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/login-action\"\n        },\n        idpAlias: \"mockIdpAlias\"\n    }}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/login-action\"\n        },\n        idpAlias: \"mockIdpAlias\"\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Default:\n- Purpose: Tests standard behavior with mock data.\n- Scenario: The component renders with a mocked identity provider alias (`mockIdpAlias`) and a login action URL (`/login-action`).\n- Key Aspect: Ensures the default behavior of the component with standard values for kcContext."
+        },
+        "login-login-idp-link-confirm-ftl--with-form-submission-error": {
+          "id": "login-login-idp-link-confirm-ftl--with-form-submission-error",
+          "name": "With Form Submission Error",
+          "snippet": "const WithFormSubmissionError = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/error\"\n        },\n        idpAlias: \"mockIdpAlias\",\n        message: {\n            type: \"error\",\n            summary: \"An error occurred during form submission.\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithFormSubmissionError = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/error\"\n        },\n        idpAlias: \"mockIdpAlias\",\n        message: {\n            type: \"error\",\n            summary: \"An error occurred during form submission.\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithFormSubmissionError:\n- Purpose: Tests how the component handles form submission errors.\n- Scenario: Simulates a form submission error by setting the login action URL to `/error` and displays an error message.\n- Key Aspect: Verifies that the component can display error messages during form submission failure, ensuring proper error handling."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

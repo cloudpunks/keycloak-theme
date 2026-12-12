@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-code-ftl": {
+      "id": "login-code-ftl",
+      "path": "./src/login/pages/code/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/code/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/code/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/code/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"code.ftl\" });\n\nconst meta = {\n    title: \"login/code.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\n\n/**\n * This reflects the state when \"Dark Theme\" is set to \"Disabled\" in the realm settings\n * (Theme configuration tab of the Keycloak Admin UI).\n *\n * You should enable this configuration if you want to hide the \"dark mode switch\"\n * and ensure that the theme always renders in light mode, even if the user's system\n * preference is set to dark.\n */\nexport const WithDarkModeForbidden: Story = {\n    args: {\n        kcContext: {\n            darkMode: false\n        }\n    }\n};\n\nexport const WithErrorCode: Story = {\n    args: {\n        kcContext: {\n            code: {\n                success: false,\n                error: \"Failed to generate code\"\n            }\n        }\n    }\n};\nexport const WithFrenchLanguage: Story = {\n    args: {\n        kcContext: {\n            locale: {\n                currentLanguageTag: \"fr\"\n            },\n            code: {\n                success: true,\n                code: \"XYZ789\"\n            }\n        }\n    }\n};\nexport const WithHtmlErrorMessage: Story = {\n    args: {\n        kcContext: {\n            code: {\n                success: false,\n                error: \"Something went wrong. <a href='https://example.com'>Try again</a>\"\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

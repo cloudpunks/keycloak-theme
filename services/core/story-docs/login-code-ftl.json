@@ -1,0 +1,130 @@
+{
+  "components": {
+    "login-code-ftl": {
+      "id": "login-code-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/code/Page.stories.tsx",
+      "stories": {
+        "login-code-ftl--default": {
+          "id": "login-code-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-code-ftl--with-dark-mode-forbidden": {
+          "id": "login-code-ftl--with-dark-mode-forbidden",
+          "name": "With Dark Mode Forbidden",
+          "snippet": "const WithDarkModeForbidden = () => (\n  <KcPageStory\n    kcContext={{\n        darkMode: false\n    }}\n  />\n);",
+          "template": [
+            "const WithDarkModeForbidden = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        darkMode: false\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "This reflects the state when \"Dark Theme\" is set to \"Disabled\" in the realm settings\n(Theme configuration tab of the Keycloak Admin UI).\n\nYou should enable this configuration if you want to hide the \"dark mode switch\"\nand ensure that the theme always renders in light mode, even if the user's system\npreference is set to dark."
+        },
+        "login-code-ftl--with-error-code": {
+          "id": "login-code-ftl--with-error-code",
+          "name": "With Error Code",
+          "snippet": "const WithErrorCode = () => (\n  <KcPageStory\n    kcContext={{\n        code: {\n            success: false,\n            error: \"Failed to generate code\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithErrorCode = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        code: {\n            success: false,\n            error: \"Failed to generate code\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-code-ftl--with-french-language": {
+          "id": "login-code-ftl--with-french-language",
+          "name": "With French Language",
+          "snippet": "const WithFrenchLanguage = () => (\n  <KcPageStory\n    kcContext={{\n        locale: {\n            currentLanguageTag: \"fr\"\n        },\n        code: {\n            success: true,\n            code: \"XYZ789\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithFrenchLanguage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        locale: {\n            currentLanguageTag: \"fr\"\n        },\n        code: {\n            success: true,\n            code: \"XYZ789\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-code-ftl--with-html-error-message": {
+          "id": "login-code-ftl--with-html-error-message",
+          "name": "With Html Error Message",
+          "snippet": "const WithHtmlErrorMessage = () => (\n  <KcPageStory\n    kcContext={{\n        code: {\n            success: false,\n            error: \"Something went wrong. <a href='https://example.com'>Try again</a>\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithHtmlErrorMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        code: {\n            success: false,\n            error: \"Something went wrong. <a href='https://example.com'>Try again</a>\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

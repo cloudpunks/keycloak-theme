@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-info-ftl": {
+      "id": "login-info-ftl",
+      "path": "./src/login/pages/info/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/info/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/info/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/info/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"info.ftl\" });\n\nconst meta = {\n    title: \"login/info.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {\n    args: {\n        kcContext: {\n            messageHeader: \"Message header\",\n            message: {\n                summary: \"Server info message\"\n            }\n        }\n    }\n};\n\n\nexport const WithLinkBack: Story = {\n    args: {\n        kcContext: {\n            messageHeader: \"Message header\",\n            message: {\n                summary: \"Server message\"\n            },\n            actionUri: undefined\n        }\n    }\n};\n\nexport const WithRequiredActions: Story = {\n    args: {\n        kcContext: {\n            messageHeader: \"Message header\",\n            message: {\n                summary: \"Required actions: \"\n            },\n            requiredActions: [\n                \"CONFIGURE_TOTP\",\n                \"UPDATE_PROFILE\",\n                \"VERIFY_EMAIL\",\n                \"CUSTOM_ACTION\"\n            ],\n            \"x-keycloakify\": {\n                messages: {\n                    \"requiredAction.CUSTOM_ACTION\": \"Custom action\"\n                }\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

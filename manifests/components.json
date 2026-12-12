@@ -1,0 +1,389 @@
+{
+  "v": 1,
+  "components": {
+    "login-code-ftl": {
+      "id": "login-code-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-code-ftl.json#/components/login-code-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-code-ftl.json#/components/login-code-ftl"
+      }
+    },
+    "login-delete-account-confirm-ftl": {
+      "id": "login-delete-account-confirm-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-delete-account-confirm-ftl.json#/components/login-delete-account-confirm-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-delete-account-confirm-ftl.json#/components/login-delete-account-confirm-ftl"
+      }
+    },
+    "login-delete-credential-ftl": {
+      "id": "login-delete-credential-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-delete-credential-ftl.json#/components/login-delete-credential-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-delete-credential-ftl.json#/components/login-delete-credential-ftl"
+      }
+    },
+    "login-error-ftl": {
+      "id": "login-error-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-error-ftl.json#/components/login-error-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-error-ftl.json#/components/login-error-ftl"
+      }
+    },
+    "login-frontchannel-logout-ftl": {
+      "id": "login-frontchannel-logout-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-frontchannel-logout-ftl.json#/components/login-frontchannel-logout-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-frontchannel-logout-ftl.json#/components/login-frontchannel-logout-ftl"
+      }
+    },
+    "login-idp-review-user-profile-ftl": {
+      "id": "login-idp-review-user-profile-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-idp-review-user-profile-ftl.json#/components/login-idp-review-user-profile-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-idp-review-user-profile-ftl.json#/components/login-idp-review-user-profile-ftl"
+      }
+    },
+    "login-info-ftl": {
+      "id": "login-info-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-info-ftl.json#/components/login-info-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-info-ftl.json#/components/login-info-ftl"
+      }
+    },
+    "login-link-idp-action-ftl": {
+      "id": "login-link-idp-action-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-link-idp-action-ftl.json#/components/login-link-idp-action-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-link-idp-action-ftl.json#/components/login-link-idp-action-ftl"
+      }
+    },
+    "login-login-config-totp-ftl": {
+      "id": "login-login-config-totp-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-config-totp-ftl.json#/components/login-login-config-totp-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-config-totp-ftl.json#/components/login-login-config-totp-ftl"
+      }
+    },
+    "login-login-idp-link-confirm-override-ftl": {
+      "id": "login-login-idp-link-confirm-override-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-idp-link-confirm-override-ftl.json#/components/login-login-idp-link-confirm-override-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-idp-link-confirm-override-ftl.json#/components/login-login-idp-link-confirm-override-ftl"
+      }
+    },
+    "login-login-idp-link-confirm-ftl": {
+      "id": "login-login-idp-link-confirm-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-idp-link-confirm-ftl.json#/components/login-login-idp-link-confirm-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-idp-link-confirm-ftl.json#/components/login-login-idp-link-confirm-ftl"
+      }
+    },
+    "login-login-idp-link-email-ftl": {
+      "id": "login-login-idp-link-email-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-idp-link-email-ftl.json#/components/login-login-idp-link-email-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-idp-link-email-ftl.json#/components/login-login-idp-link-email-ftl"
+      }
+    },
+    "login-login-oauth-grant-ftl": {
+      "id": "login-login-oauth-grant-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-oauth-grant-ftl.json#/components/login-login-oauth-grant-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-oauth-grant-ftl.json#/components/login-login-oauth-grant-ftl"
+      }
+    },
+    "login-login-oauth2-device-verify-user-code-ftl": {
+      "id": "login-login-oauth2-device-verify-user-code-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-oauth2-device-verify-user-code-ftl.json#/components/login-login-oauth2-device-verify-user-code-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-oauth2-device-verify-user-code-ftl.json#/components/login-login-oauth2-device-verify-user-code-ftl"
+      }
+    },
+    "login-login-otp-ftl": {
+      "id": "login-login-otp-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-otp-ftl.json#/components/login-login-otp-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-otp-ftl.json#/components/login-login-otp-ftl"
+      }
+    },
+    "login-login-page-expired-ftl": {
+      "id": "login-login-page-expired-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-page-expired-ftl.json#/components/login-login-page-expired-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-page-expired-ftl.json#/components/login-login-page-expired-ftl"
+      }
+    },
+    "login-login-passkeys-conditional-authenticate-ftl": {
+      "id": "login-login-passkeys-conditional-authenticate-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-passkeys-conditional-authenticate-ftl.json#/components/login-login-passkeys-conditional-authenticate-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-passkeys-conditional-authenticate-ftl.json#/components/login-login-passkeys-conditional-authenticate-ftl"
+      }
+    },
+    "login-login-password-ftl": {
+      "id": "login-login-password-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-password-ftl.json#/components/login-login-password-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-password-ftl.json#/components/login-login-password-ftl"
+      }
+    },
+    "login-login-recovery-authn-code-config-ftl": {
+      "id": "login-login-recovery-authn-code-config-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-recovery-authn-code-config-ftl.json#/components/login-login-recovery-authn-code-config-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-recovery-authn-code-config-ftl.json#/components/login-login-recovery-authn-code-config-ftl"
+      }
+    },
+    "login-login-recovery-authn-code-input-ftl": {
+      "id": "login-login-recovery-authn-code-input-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-recovery-authn-code-input-ftl.json#/components/login-login-recovery-authn-code-input-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-recovery-authn-code-input-ftl.json#/components/login-login-recovery-authn-code-input-ftl"
+      }
+    },
+    "login-login-reset-otp-ftl": {
+      "id": "login-login-reset-otp-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-reset-otp-ftl.json#/components/login-login-reset-otp-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-reset-otp-ftl.json#/components/login-login-reset-otp-ftl"
+      }
+    },
+    "login-login-reset-password-ftl": {
+      "id": "login-login-reset-password-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-reset-password-ftl.json#/components/login-login-reset-password-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-reset-password-ftl.json#/components/login-login-reset-password-ftl"
+      }
+    },
+    "login-login-update-password-ftl": {
+      "id": "login-login-update-password-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-update-password-ftl.json#/components/login-login-update-password-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-update-password-ftl.json#/components/login-login-update-password-ftl"
+      }
+    },
+    "login-login-update-profile-ftl": {
+      "id": "login-login-update-profile-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-update-profile-ftl.json#/components/login-login-update-profile-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-update-profile-ftl.json#/components/login-login-update-profile-ftl"
+      }
+    },
+    "login-login-username-ftl": {
+      "id": "login-login-username-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-username-ftl.json#/components/login-login-username-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-username-ftl.json#/components/login-login-username-ftl"
+      }
+    },
+    "login-login-verify-email-ftl": {
+      "id": "login-login-verify-email-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-verify-email-ftl.json#/components/login-login-verify-email-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-verify-email-ftl.json#/components/login-login-verify-email-ftl"
+      }
+    },
+    "login-login-x509-info-ftl": {
+      "id": "login-login-x509-info-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-x509-info-ftl.json#/components/login-login-x509-info-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-x509-info-ftl.json#/components/login-login-x509-info-ftl"
+      }
+    },
+    "login-login-ftl": {
+      "id": "login-login-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-login-ftl.json#/components/login-login-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-login-ftl.json#/components/login-login-ftl"
+      }
+    },
+    "login-logout-confirm-ftl": {
+      "id": "login-logout-confirm-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-logout-confirm-ftl.json#/components/login-logout-confirm-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-logout-confirm-ftl.json#/components/login-logout-confirm-ftl"
+      }
+    },
+    "login-register-ftl": {
+      "id": "login-register-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-register-ftl.json#/components/login-register-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-register-ftl.json#/components/login-register-ftl"
+      }
+    },
+    "login-saml-post-form-ftl": {
+      "id": "login-saml-post-form-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-saml-post-form-ftl.json#/components/login-saml-post-form-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-saml-post-form-ftl.json#/components/login-saml-post-form-ftl"
+      }
+    },
+    "login-select-authenticator-ftl": {
+      "id": "login-select-authenticator-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-select-authenticator-ftl.json#/components/login-select-authenticator-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-select-authenticator-ftl.json#/components/login-select-authenticator-ftl"
+      }
+    },
+    "login-select-organization-ftl": {
+      "id": "login-select-organization-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-select-organization-ftl.json#/components/login-select-organization-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-select-organization-ftl.json#/components/login-select-organization-ftl"
+      }
+    },
+    "login-terms-ftl": {
+      "id": "login-terms-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-terms-ftl.json#/components/login-terms-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-terms-ftl.json#/components/login-terms-ftl"
+      }
+    },
+    "login-update-email-ftl": {
+      "id": "login-update-email-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-update-email-ftl.json#/components/login-update-email-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-update-email-ftl.json#/components/login-update-email-ftl"
+      }
+    },
+    "login-webauthn-authenticate-ftl": {
+      "id": "login-webauthn-authenticate-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-webauthn-authenticate-ftl.json#/components/login-webauthn-authenticate-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-webauthn-authenticate-ftl.json#/components/login-webauthn-authenticate-ftl"
+      }
+    },
+    "login-webauthn-error-ftl": {
+      "id": "login-webauthn-error-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-webauthn-error-ftl.json#/components/login-webauthn-error-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-webauthn-error-ftl.json#/components/login-webauthn-error-ftl"
+      }
+    },
+    "login-webauthn-register-ftl": {
+      "id": "login-webauthn-register-ftl",
+      "name": "KcPageStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/login-webauthn-register-ftl.json#/components/login-webauthn-register-ftl"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/login-webauthn-register-ftl.json#/components/login-webauthn-register-ftl"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "components": {
+    "login-login-update-profile-ftl": {
+      "id": "login-login-update-profile-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-update-profile/Page.stories.tsx",
+      "stories": {
+        "login-login-update-profile-ftl--default": {
+          "id": "login-login-update-profile-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-login-update-profile-ftl--with-profile-error": {
+          "id": "login-login-update-profile-ftl--with-profile-error",
+          "name": "With Profile Error",
+          "snippet": "const WithProfileError = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        messagesPerField: {\n            existsError: (field: string) => field === \"email\",\n            get: () => \"Invalid email format\"\n        },\n        isAppInitiatedAction: false\n    }}\n  />\n);",
+          "template": [
+            "const WithProfileError = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        messagesPerField: {\n            existsError: (field: string) => field === \"email\",\n            get: () => \"Invalid email format\"\n        },\n        isAppInitiatedAction: false\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithProfileError:\n- Purpose: Tests when an error occurs in one or more profile fields (e.g., invalid email format).\n- Scenario: The component displays error messages next to the affected fields.\n- Key Aspect: Ensures the profile fields show error messages when validation fails."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

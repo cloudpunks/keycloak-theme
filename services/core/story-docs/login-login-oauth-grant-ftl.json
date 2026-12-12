@@ -1,0 +1,90 @@
+{
+  "components": {
+    "login-login-oauth-grant-ftl": {
+      "id": "login-login-oauth-grant-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-oauth-grant/Page.stories.tsx",
+      "stories": {
+        "login-login-oauth-grant-ftl--default": {
+          "id": "login-login-oauth-grant-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            oauthAction: \"/oauth-action\"\n        },\n        oauth: {\n            clientScopesRequested: [\n                { consentScreenText: \"Scope1\", dynamicScopeParameter: \"dynamicScope1\" },\n                { consentScreenText: \"Scope2\" }\n            ],\n            code: \"mockCode\"\n        },\n        client: {\n            attributes: {\n                policyUri: \"https://twitter.com/en/tos\",\n                tosUri: \"https://twitter.com/en/privacy\"\n            },\n            name: \"Twitter\",\n            clientId: \"twitter-client-id\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            oauthAction: \"/oauth-action\"\n        },\n        oauth: {\n            clientScopesRequested: [\n                { consentScreenText: \"Scope1\", dynamicScopeParameter: \"dynamicScope1\" },\n                { consentScreenText: \"Scope2\" }\n            ],\n            code: \"mockCode\"\n        },\n        client: {\n            attributes: {\n                policyUri: \"https://twitter.com/en/tos\",\n                tosUri: \"https://twitter.com/en/privacy\"\n            },\n            name: \"Twitter\",\n            clientId: \"twitter-client-id\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Default:\n- Purpose: Tests the default behavior with meaningful logo (Twitter).\n- Scenario: The component renders with Twitter as the client, displaying its logo, policy, and terms of service links.\n- Key Aspect: Ensures the component works with a realistic `logoUri` and client name."
+        },
+        "login-login-oauth-grant-ftl--without-scopes": {
+          "id": "login-login-oauth-grant-ftl--without-scopes",
+          "name": "Without Scopes",
+          "snippet": "const WithoutScopes = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            oauthAction: \"/oauth-action\"\n        },\n        oauth: {\n            clientScopesRequested: [],\n            code: \"mockCode\"\n        },\n        client: {\n            attributes: {\n                policyUri: \"https://twitter.com/en/tos\",\n                tosUri: \"https://twitter.com/en/privacy\"\n            },\n            name: \"Twitter\",\n            clientId: \"twitter-client-id\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithoutScopes = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            oauthAction: \"/oauth-action\"\n        },\n        oauth: {\n            clientScopesRequested: [],\n            code: \"mockCode\"\n        },\n        client: {\n            attributes: {\n                policyUri: \"https://twitter.com/en/tos\",\n                tosUri: \"https://twitter.com/en/privacy\"\n            },\n            name: \"Twitter\",\n            clientId: \"twitter-client-id\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithoutScopes:\n- Purpose: Tests the component when no OAuth scopes are requested.\n- Scenario: The component renders with no scopes listed under the consent screen.\n- Key Aspect: Ensures the component renders correctly when there are no requested scopes."
+        },
+        "login-login-oauth-grant-ftl--with-form-submission-error": {
+          "id": "login-login-oauth-grant-ftl--with-form-submission-error",
+          "name": "With Form Submission Error",
+          "snippet": "const WithFormSubmissionError = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            oauthAction: \"/error\"\n        },\n        oauth: {\n            clientScopesRequested: [\n                { consentScreenText: \"Scope1\", dynamicScopeParameter: \"dynamicScope1\" },\n                { consentScreenText: \"Scope2\" }\n            ],\n            code: \"mockCode\"\n        },\n        client: {\n            attributes: {\n                policyUri: \"https://twitter.com/en/tos\",\n                tosUri: \"https://twitter.com/en/privacy\"\n            },\n            name: \"Twitter\",\n            clientId: \"twitter-client-id\"\n        },\n        message: {\n            type: \"error\",\n            summary: \"An error occurred during form submission.\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithFormSubmissionError = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            oauthAction: \"/error\"\n        },\n        oauth: {\n            clientScopesRequested: [\n                { consentScreenText: \"Scope1\", dynamicScopeParameter: \"dynamicScope1\" },\n                { consentScreenText: \"Scope2\" }\n            ],\n            code: \"mockCode\"\n        },\n        client: {\n            attributes: {\n                policyUri: \"https://twitter.com/en/tos\",\n                tosUri: \"https://twitter.com/en/privacy\"\n            },\n            name: \"Twitter\",\n            clientId: \"twitter-client-id\"\n        },\n        message: {\n            type: \"error\",\n            summary: \"An error occurred during form submission.\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithFormSubmissionError:\n- Purpose: Tests how the component handles form submission errors.\n- Scenario: The `oauthAction` URL is set to an error route and an error message is displayed.\n- Key Aspect: Ensures that the component can display error messages when form submission fails."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-update-email-ftl": {
+      "id": "login-update-email-ftl",
+      "path": "./src/login/pages/update-email/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/update-email/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/update-email/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/update-email/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"update-email.ftl\" });\n\nconst meta = {\n    title: \"login/update-email.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\n/**\n * WithAppInitiatedAction:\n * - Purpose: Tests when the form is displayed as part of an application-initiated action.\n * - Scenario: The component renders the form with additional buttons like \"Cancel.\"\n * - Key Aspect: Ensures the \"Cancel\" button is visible and functional during app-initiated actions.\n */\nexport const WithAppInitiatedAction: Story = {\n    args: {\n        kcContext: {\n            url: {\n                loginAction: \"/mock-login-action\"\n            },\n            messagesPerField: {\n                exists: () => false\n            },\n            isAppInitiatedAction: true\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "components": {
+    "login-update-email-ftl": {
+      "id": "login-update-email-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/update-email/Page.stories.tsx",
+      "stories": {
+        "login-update-email-ftl--default": {
+          "id": "login-update-email-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-update-email-ftl--with-app-initiated-action": {
+          "id": "login-update-email-ftl--with-app-initiated-action",
+          "name": "With App Initiated Action",
+          "snippet": "const WithAppInitiatedAction = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        messagesPerField: {\n            exists: () => false\n        },\n        isAppInitiatedAction: true\n    }}\n  />\n);",
+          "template": [
+            "const WithAppInitiatedAction = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        messagesPerField: {\n            exists: () => false\n        },\n        isAppInitiatedAction: true\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithAppInitiatedAction:\n- Purpose: Tests when the form is displayed as part of an application-initiated action.\n- Scenario: The component renders the form with additional buttons like \"Cancel.\"\n- Key Aspect: Ensures the \"Cancel\" button is visible and functional during app-initiated actions."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

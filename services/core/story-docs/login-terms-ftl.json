@@ -1,0 +1,137 @@
+{
+  "components": {
+    "login-terms-ftl": {
+      "id": "login-terms-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/terms/Page.stories.tsx",
+      "stories": {
+        "login-terms-ftl--default": {
+          "id": "login-terms-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <KcPageStory\n    kcContext={{\n        \"x-keycloakify\": {\n            messages: {\n                termsText: \"<p>My terms in <strong>English</strong></p>\"\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        \"x-keycloakify\": {\n            messages: {\n                termsText: \"<p>My terms in <strong>English</strong></p>\"\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-terms-ftl--arabic": {
+          "id": "login-terms-ftl--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => (\n  <KcPageStory\n    kcContext={{\n        locale: {\n            currentLanguageTag: \"ar\",\n            rtl: true\n        },\n        \"x-keycloakify\": {\n            messages: {\n                termsText: \"<p>شروطي باللغة <strong>العربية</strong></p>\"\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const Arabic = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        locale: {\n            currentLanguageTag: \"ar\",\n            rtl: true\n        },\n        \"x-keycloakify\": {\n            messages: {\n                termsText: \"<p>شروطي باللغة <strong>العربية</strong></p>\"\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-terms-ftl--french": {
+          "id": "login-terms-ftl--french",
+          "name": "French",
+          "snippet": "const French = () => (\n  <KcPageStory\n    kcContext={{\n        locale: {\n            currentLanguageTag: \"fr\"\n        },\n        \"x-keycloakify\": {\n            // cSpell: disable\n            messages: {\n                termsText: \"<p>Mes terme en <strong>Français</strong></p>\"\n            }\n            // cSpell: enable\n        }\n    }}\n  />\n);",
+          "template": [
+            "const French = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        locale: {\n            currentLanguageTag: \"fr\"\n        },\n        \"x-keycloakify\": {\n            // cSpell: disable\n            messages: {\n                termsText: \"<p>Mes terme en <strong>Français</strong></p>\"\n            }\n            // cSpell: enable\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-terms-ftl--spanish": {
+          "id": "login-terms-ftl--spanish",
+          "name": "Spanish",
+          "snippet": "const Spanish = () => (\n  <KcPageStory\n    kcContext={{\n        locale: {\n            currentLanguageTag: \"es\"\n        },\n        \"x-keycloakify\": {\n            messages: {\n                termsText: \"<p>Mis términos en <strong>Español</strong></p>\"\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const Spanish = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        locale: {\n            currentLanguageTag: \"es\"\n        },\n        \"x-keycloakify\": {\n            messages: {\n                termsText: \"<p>Mis términos en <strong>Español</strong></p>\"\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-terms-ftl--long-message": {
+          "id": "login-terms-ftl--long-message",
+          "name": "Long Message",
+          "snippet": "const LongMessage = () => (\n  <KcPageStory\n    kcContext={{\n        \"x-keycloakify\": {\n            messages: {\n                termsText: `\n                        <p>These are the terms and conditions. Please read them carefully.</p>\n                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum.</p>\n                        <p>Cras vehicula diam vel metus faucibus, at scelerisque lacus pretium. Donec ac consectetur justo. Morbi in sollicitudin nulla.</p>\n                        <p>Suspendisse potenti. Phasellus pharetra consequat ante, at dictum ligula volutpat a. Quisque ultricies velit nec nulla gravida accumsan.</p>\n                        <p>Curabitur tristique, magna id hendrerit tristique, enim nunc laoreet erat, non accumsan lacus arcu et nulla.</p>\n                        <p>Fusce feugiat nisi orci, in placerat dui luctus ut. Suspendisse in velit eu urna auctor consequat a euismod enim.</p>\n                        <p>Etiam et massa a sapien pharetra mollis. In lacinia quam id libero tincidunt, at egestas felis viverra.</p>\n                        <p>Nunc pulvinar imperdiet facilisis. Curabitur ultricies dictum lectus, nec consectetur metus fringilla id.</p>\n                        <p><strong>Please accept the terms to proceed.</strong></p>\n                    `\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const LongMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        \"x-keycloakify\": {\n            messages: {\n                termsText: `\n                        <p>These are the terms and conditions. Please read them carefully.</p>\n                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum.</p>\n                        <p>Cras vehicula diam vel metus faucibus, at scelerisque lacus pretium. Donec ac consectetur justo. Morbi in sollicitudin nulla.</p>\n                        <p>Suspendisse potenti. Phasellus pharetra consequat ante, at dictum ligula volutpat a. Quisque ultricies velit nec nulla gravida accumsan.</p>\n                        <p>Curabitur tristique, magna id hendrerit tristique, enim nunc laoreet erat, non accumsan lacus arcu et nulla.</p>\n                        <p>Fusce feugiat nisi orci, in placerat dui luctus ut. Suspendisse in velit eu urna auctor consequat a euismod enim.</p>\n                        <p>Etiam et massa a sapien pharetra mollis. In lacinia quam id libero tincidunt, at egestas felis viverra.</p>\n                        <p>Nunc pulvinar imperdiet facilisis. Curabitur ultricies dictum lectus, nec consectetur metus fringilla id.</p>\n                        <p><strong>Please accept the terms to proceed.</strong></p>\n                    `\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

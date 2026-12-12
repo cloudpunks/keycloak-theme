@@ -1,0 +1,115 @@
+{
+  "components": {
+    "login-login-verify-email-ftl": {
+      "id": "login-login-verify-email-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-verify-email/Page.stories.tsx",
+      "stories": {
+        "login-login-verify-email-ftl--default": {
+          "id": "login-login-verify-email-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <KcPageStory\n    kcContext={{\n        message: {\n            summary: \"You need to verify your email to activate your account.\",\n            type: \"warning\"\n        },\n        user: {\n            email: \"john.doe@gmail.com\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        message: {\n            summary: \"You need to verify your email to activate your account.\",\n            type: \"warning\"\n        },\n        user: {\n            email: \"john.doe@gmail.com\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-verify-email-ftl--with-success-message": {
+          "id": "login-login-verify-email-ftl--with-success-message",
+          "name": "With Success Message",
+          "snippet": "const WithSuccessMessage = () => (\n  <KcPageStory\n    kcContext={{\n        message: {\n            summary: \"Your email has been successfully verified.\",\n            type: \"success\"\n        },\n        user: {\n            email: \"john.doe@gmail.com\"\n        },\n        url: {\n            loginAction: \"/mock-login-action\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithSuccessMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        message: {\n            summary: \"Your email has been successfully verified.\",\n            type: \"success\"\n        },\n        user: {\n            email: \"john.doe@gmail.com\"\n        },\n        url: {\n            loginAction: \"/mock-login-action\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithSuccessMessage:\n- Purpose: Tests when the email verification is successful, and the user receives a confirmation message.\n- Scenario: The component renders a success message instead of a warning or error.\n- Key Aspect: Ensures the success message is displayed correctly when the email is successfully verified."
+        },
+        "login-login-verify-email-ftl--with-error-message": {
+          "id": "login-login-verify-email-ftl--with-error-message",
+          "name": "With Error Message",
+          "snippet": "const WithErrorMessage = () => (\n  <KcPageStory\n    kcContext={{\n        message: {\n            summary: \"There was an error verifying your email. Please try again.\",\n            type: \"error\"\n        },\n        user: {\n            email: \"john.doe@gmail.com\"\n        },\n        url: {\n            loginAction: \"/mock-login-action\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithErrorMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        message: {\n            summary: \"There was an error verifying your email. Please try again.\",\n            type: \"error\"\n        },\n        user: {\n            email: \"john.doe@gmail.com\"\n        },\n        url: {\n            loginAction: \"/mock-login-action\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithErrorMessage:\n- Purpose: Tests when there is an error during the email verification process.\n- Scenario: The component renders an error message indicating the email verification failed.\n- Key Aspect: Ensures the error message is shown correctly when the verification process encounters an issue."
+        },
+        "login-login-verify-email-ftl--with-info-message": {
+          "id": "login-login-verify-email-ftl--with-info-message",
+          "name": "With Info Message",
+          "snippet": "const WithInfoMessage = () => (\n  <KcPageStory\n    kcContext={{\n        message: {\n            summary: \"Please verify your email to continue using our services.\",\n            type: \"info\"\n        },\n        user: {\n            email: \"john.doe@gmail.com\"\n        },\n        url: {\n            loginAction: \"/mock-login-action\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithInfoMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        message: {\n            summary: \"Please verify your email to continue using our services.\",\n            type: \"info\"\n        },\n        user: {\n            email: \"john.doe@gmail.com\"\n        },\n        url: {\n            loginAction: \"/mock-login-action\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithInfoMessage:\n- Purpose: Tests when the user is prompted to verify their email without any urgency.\n- Scenario: The component renders with an informational message for email verification.\n- Key Aspect: Ensures the informational message is displayed properly."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

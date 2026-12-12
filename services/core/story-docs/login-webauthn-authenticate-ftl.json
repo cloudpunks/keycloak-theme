@@ -1,0 +1,158 @@
+{
+  "components": {
+    "login-webauthn-authenticate-ftl": {
+      "id": "login-webauthn-authenticate-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/webauthn-authenticate/Page.stories.tsx",
+      "stories": {
+        "login-webauthn-authenticate-ftl--default": {
+          "id": "login-webauthn-authenticate-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-webauthn-authenticate-ftl--with-try-another-way": {
+          "id": "login-webauthn-authenticate-ftl--with-try-another-way",
+          "name": "With Try Another Way",
+          "snippet": "const WithTryAnotherWay = () => (\n  <KcPageStory\n    kcContext={{\n        auth: {\n            showTryAnotherWayLink: true\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithTryAnotherWay = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        auth: {\n            showTryAnotherWayLink: true\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-webauthn-authenticate-ftl--with-multiple-authenticators": {
+          "id": "login-webauthn-authenticate-ftl--with-multiple-authenticators",
+          "name": "With Multiple Authenticators",
+          "snippet": "const WithMultipleAuthenticators = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        authenticators: {\n            authenticators: [\n                {\n                    credentialId: \"authenticator-1\",\n                    label: \"Security Key 1\",\n                    transports: {\n                        iconClass: \"kcAuthenticatorUsbIcon\",\n                        displayNameProperties: [\"USB\"]\n                    },\n                    createdAt: \"2023-01-01\"\n                },\n                {\n                    credentialId: \"authenticator-2\",\n                    label: \"Security Key 2\",\n                    transports: {\n                        iconClass: \"kcAuthenticatorNfcIcon\",\n                        displayNameProperties: [\"NFC\"]\n                    },\n                    createdAt: \"2023-02-01\"\n                }\n            ]\n        },\n        shouldDisplayAuthenticators: true\n    }}\n  />\n);",
+          "template": [
+            "const WithMultipleAuthenticators = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        authenticators: {\n            authenticators: [\n                {\n                    credentialId: \"authenticator-1\",\n                    label: \"Security Key 1\",\n                    transports: {\n                        iconClass: \"kcAuthenticatorUsbIcon\",\n                        displayNameProperties: [\"USB\"]\n                    },\n                    createdAt: \"2023-01-01\"\n                },\n                {\n                    credentialId: \"authenticator-2\",\n                    label: \"Security Key 2\",\n                    transports: {\n                        iconClass: \"kcAuthenticatorNfcIcon\",\n                        displayNameProperties: [\"NFC\"]\n                    },\n                    createdAt: \"2023-02-01\"\n                }\n            ]\n        },\n        shouldDisplayAuthenticators: true\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithMultipleAuthenticators:\n- Purpose: Tests when multiple WebAuthn authenticators are available for selection.\n- Scenario: The component renders multiple authenticators, allowing the user to choose between them.\n- Key Aspect: Ensures that the available authenticators are displayed, and the user can select one."
+        },
+        "login-webauthn-authenticate-ftl--with-single-authenticator": {
+          "id": "login-webauthn-authenticate-ftl--with-single-authenticator",
+          "name": "With Single Authenticator",
+          "snippet": "const WithSingleAuthenticator = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        authenticators: {\n            authenticators: [\n                {\n                    credentialId: \"authenticator-1\",\n                    label: \"My Security Key\",\n                    transports: {\n                        iconClass: \"kcAuthenticatorUsbIcon\",\n                        displayNameProperties: [\"USB\"]\n                    },\n                    createdAt: \"2023-01-01\"\n                }\n            ]\n        },\n        shouldDisplayAuthenticators: true\n    }}\n  />\n);",
+          "template": [
+            "const WithSingleAuthenticator = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        authenticators: {\n            authenticators: [\n                {\n                    credentialId: \"authenticator-1\",\n                    label: \"My Security Key\",\n                    transports: {\n                        iconClass: \"kcAuthenticatorUsbIcon\",\n                        displayNameProperties: [\"USB\"]\n                    },\n                    createdAt: \"2023-01-01\"\n                }\n            ]\n        },\n        shouldDisplayAuthenticators: true\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithSingleAuthenticator:\n- Purpose: Tests when only one WebAuthn authenticator is available.\n- Scenario: The component renders the WebAuthn form with a single available authenticator.\n- Key Aspect: Ensures the form renders correctly when there is only one authenticator available."
+        },
+        "login-webauthn-authenticate-ftl--with-error-during-authentication": {
+          "id": "login-webauthn-authenticate-ftl--with-error-during-authentication",
+          "name": "With Error During Authentication",
+          "snippet": "const WithErrorDuringAuthentication = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        authenticators: {\n            authenticators: [\n                {\n                    credentialId: \"authenticator-1\",\n                    label: \"My Security Key\",\n                    transports: {\n                        iconClass: \"kcAuthenticatorUsbIcon\",\n                        displayNameProperties: [\"USB\"]\n                    },\n                    createdAt: \"2023-01-01\"\n                }\n            ]\n        },\n        shouldDisplayAuthenticators: true,\n        message: {\n            summary: \"An error occurred during WebAuthn authentication.\",\n            type: \"error\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithErrorDuringAuthentication = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        authenticators: {\n            authenticators: [\n                {\n                    credentialId: \"authenticator-1\",\n                    label: \"My Security Key\",\n                    transports: {\n                        iconClass: \"kcAuthenticatorUsbIcon\",\n                        displayNameProperties: [\"USB\"]\n                    },\n                    createdAt: \"2023-01-01\"\n                }\n            ]\n        },\n        shouldDisplayAuthenticators: true,\n        message: {\n            summary: \"An error occurred during WebAuthn authentication.\",\n            type: \"error\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithErrorDuringAuthentication:\n- Purpose: Tests the behavior when an error occurs during WebAuthn authentication.\n- Scenario: The component renders with an error message displayed to the user.\n- Key Aspect: Ensures the form handles authentication errors and displays a relevant message."
+        },
+        "login-webauthn-authenticate-ftl--with-java-script-disabled": {
+          "id": "login-webauthn-authenticate-ftl--with-java-script-disabled",
+          "name": "With Java Script Disabled",
+          "snippet": "const WithJavaScriptDisabled = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        authenticators: {\n            authenticators: [\n                {\n                    credentialId: \"authenticator-1\",\n                    label: \"My Security Key\",\n                    transports: {\n                        iconClass: \"kcAuthenticatorUsbIcon\",\n                        displayNameProperties: [\"USB\"]\n                    },\n                    createdAt: \"2023-01-01\"\n                }\n            ]\n        },\n        shouldDisplayAuthenticators: true\n    }}\n  />\n);",
+          "template": [
+            "const WithJavaScriptDisabled = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        authenticators: {\n            authenticators: [\n                {\n                    credentialId: \"authenticator-1\",\n                    label: \"My Security Key\",\n                    transports: {\n                        iconClass: \"kcAuthenticatorUsbIcon\",\n                        displayNameProperties: [\"USB\"]\n                    },\n                    createdAt: \"2023-01-01\"\n                }\n            ]\n        },\n        shouldDisplayAuthenticators: true\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithJavaScriptDisabled:\n- Purpose: Tests the behavior when JavaScript is disabled or not functioning.\n- Scenario: The component renders a fallback message prompting the user to enable JavaScript for WebAuthn authentication.\n- Key Aspect: Ensures the form provides a clear message when JavaScript is required but unavailable."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

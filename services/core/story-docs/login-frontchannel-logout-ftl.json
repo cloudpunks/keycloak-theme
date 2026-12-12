@@ -1,0 +1,54 @@
+{
+  "components": {
+    "login-frontchannel-logout-ftl": {
+      "id": "login-frontchannel-logout-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/frontchannel-logout/Page.stories.tsx",
+      "stories": {
+        "login-frontchannel-logout-ftl--default": {
+          "id": "login-frontchannel-logout-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-frontchannel-logout-ftl--without-redirect-url": {
+          "id": "login-frontchannel-logout-ftl--without-redirect-url",
+          "name": "Without Redirect Url",
+          "snippet": "const WithoutRedirectUrl = () => (\n  <KcPageStory\n    kcContext={{\n        logout: {\n            clients: []\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithoutRedirectUrl = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        logout: {\n            clients: []\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

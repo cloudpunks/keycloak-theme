@@ -1,0 +1,55 @@
+{
+  "components": {
+    "login-logout-confirm-ftl": {
+      "id": "login-logout-confirm-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/logout-confirm/Page.stories.tsx",
+      "stories": {
+        "login-logout-confirm-ftl--default": {
+          "id": "login-logout-confirm-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-logout-confirm-ftl--with-custom-logout-message": {
+          "id": "login-logout-confirm-ftl--with-custom-logout-message",
+          "name": "With Custom Logout Message",
+          "snippet": "const WithCustomLogoutMessage = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            logoutConfirmAction: \"/mock-logout-action\"\n        },\n        client: {\n            baseUrl: \"/mock-client-url\"\n        },\n        logoutConfirm: {\n            code: \"mock-session-code\",\n            skipLink: false\n        },\n        message: {\n            summary: \"Are you sure you want to log out from all sessions?\",\n            type: \"warning\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithCustomLogoutMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            logoutConfirmAction: \"/mock-logout-action\"\n        },\n        client: {\n            baseUrl: \"/mock-client-url\"\n        },\n        logoutConfirm: {\n            code: \"mock-session-code\",\n            skipLink: false\n        },\n        message: {\n            summary: \"Are you sure you want to log out from all sessions?\",\n            type: \"warning\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithCustomLogoutMessage:\n- Purpose: Tests when a custom message is displayed for the logout confirmation.\n- Scenario: The component renders with a custom logout confirmation message instead of the default one.\n- Key Aspect: Ensures the custom logout message is displayed correctly."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

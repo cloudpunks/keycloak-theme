@@ -1,0 +1,104 @@
+{
+  "components": {
+    "login-idp-review-user-profile-ftl": {
+      "id": "login-idp-review-user-profile-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/idp-review-user-profile/Page.stories.tsx",
+      "stories": {
+        "login-idp-review-user-profile-ftl--default": {
+          "id": "login-idp-review-user-profile-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-idp-review-user-profile-ftl--with-form-validation-errors": {
+          "id": "login-idp-review-user-profile-ftl--with-form-validation-errors",
+          "name": "With Form Validation Errors",
+          "snippet": "const WithFormValidationErrors = () => (\n  <KcPageStory\n    kcContext={{\n        messagesPerField: {\n            existsError: (fieldName: string) =>\n                [\"email\", \"firstName\"].includes(fieldName),\n            get: (fieldName: string) => {\n                if (fieldName === \"email\") return \"Invalid email format.\";\n                if (fieldName === \"firstName\") return \"First name is required.\";\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithFormValidationErrors = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        messagesPerField: {\n            existsError: (fieldName: string) =>\n                [\"email\", \"firstName\"].includes(fieldName),\n            get: (fieldName: string) => {\n                if (fieldName === \"email\") return \"Invalid email format.\";\n                if (fieldName === \"firstName\") return \"First name is required.\";\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-idp-review-user-profile-ftl--with-read-only-fields": {
+          "id": "login-idp-review-user-profile-ftl--with-read-only-fields",
+          "name": "With Read Only Fields",
+          "snippet": "const WithReadOnlyFields = () => (\n  <KcPageStory\n    kcContext={{\n        profile: {\n            attributesByName: {\n                email: { value: \"jane.doe@example.com\", readOnly: true },\n                firstName: { value: \"Jane\", readOnly: false }\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithReadOnlyFields = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        profile: {\n            attributesByName: {\n                email: { value: \"jane.doe@example.com\", readOnly: true },\n                firstName: { value: \"Jane\", readOnly: false }\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-idp-review-user-profile-ftl--with-prefilled-form-fields": {
+          "id": "login-idp-review-user-profile-ftl--with-prefilled-form-fields",
+          "name": "With Prefilled Form Fields",
+          "snippet": "const WithPrefilledFormFields = () => (\n  <KcPageStory\n    kcContext={{\n        profile: {\n            attributesByName: {\n                firstName: { value: \"Jane\" },\n                lastName: { value: \"Doe\" },\n                email: { value: \"jane.doe@example.com\" }\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithPrefilledFormFields = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        profile: {\n            attributesByName: {\n                firstName: { value: \"Jane\" },\n                lastName: { value: \"Doe\" },\n                email: { value: \"jane.doe@example.com\" }\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

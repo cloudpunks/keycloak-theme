@@ -1,0 +1,429 @@
+{
+  "components": {
+    "login-login-ftl": {
+      "id": "login-login-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login/Page.stories.tsx",
+      "stories": {
+        "login-login-ftl--default": {
+          "id": "login-login-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-login-ftl--with-invalid-credential": {
+          "id": "login-login-ftl--with-invalid-credential",
+          "name": "With Invalid Credential",
+          "snippet": "const WithInvalidCredential = () => (\n  <KcPageStory\n    kcContext={{\n        login: {\n            username: \"johndoe\"\n        },\n        messagesPerField: {\n            // NOTE: The other functions of messagesPerField are derived from get() and\n            // existsError() so they are the only ones that need to mock.\n            existsError: (fieldName: string, ...otherFieldNames: string[]) => {\n                const fieldNames = [fieldName, ...otherFieldNames];\n                return (\n                    fieldNames.includes(\"username\") || fieldNames.includes(\"password\")\n                );\n            },\n            get: (fieldName: string) => {\n                if (fieldName === \"username\" || fieldName === \"password\") {\n                    return \"Invalid username or password.\";\n                }\n                return \"\";\n            }\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithInvalidCredential = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        login: {\n            username: \"johndoe\"\n        },\n        messagesPerField: {\n            // NOTE: The other functions of messagesPerField are derived from get() and\n            // existsError() so they are the only ones that need to mock.\n            existsError: (fieldName: string, ...otherFieldNames: string[]) => {\n                const fieldNames = [fieldName, ...otherFieldNames];\n                return (\n                    fieldNames.includes(\"username\") || fieldNames.includes(\"password\")\n                );\n            },\n            get: (fieldName: string) => {\n                if (fieldName === \"username\" || fieldName === \"password\") {\n                    return \"Invalid username or password.\";\n                }\n                return \"\";\n            }\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-webauthn": {
+          "id": "login-login-ftl--with-webauthn",
+          "name": "With Webauthn",
+          "snippet": "const WithWebauthn = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        enableWebAuthnConditionalUI: true,\n    }}\n  />\n);",
+          "template": [
+            "const WithWebauthn = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        enableWebAuthnConditionalUI: true,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--without-registration": {
+          "id": "login-login-ftl--without-registration",
+          "name": "Without Registration",
+          "snippet": "const WithoutRegistration = () => (\n  <KcPageStory\n    kcContext={{\n        realm: { registrationAllowed: false }\n    }}\n  />\n);",
+          "template": [
+            "const WithoutRegistration = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        realm: { registrationAllowed: false }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--without-remember-me": {
+          "id": "login-login-ftl--without-remember-me",
+          "name": "Without Remember Me",
+          "snippet": "const WithoutRememberMe = () => (\n  <KcPageStory\n    kcContext={{\n        realm: { rememberMe: false }\n    }}\n  />\n);",
+          "template": [
+            "const WithoutRememberMe = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        realm: { rememberMe: false }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--without-password-reset": {
+          "id": "login-login-ftl--without-password-reset",
+          "name": "Without Password Reset",
+          "snippet": "const WithoutPasswordReset = () => (\n  <KcPageStory\n    kcContext={{\n        realm: { resetPasswordAllowed: false }\n    }}\n  />\n);",
+          "template": [
+            "const WithoutPasswordReset = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        realm: { resetPasswordAllowed: false }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-email-as-username": {
+          "id": "login-login-ftl--with-email-as-username",
+          "name": "With Email As Username",
+          "snippet": "const WithEmailAsUsername = () => (\n  <KcPageStory\n    kcContext={{\n        realm: {\n            loginWithEmailAllowed: true,\n            registrationEmailAsUsername: true\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithEmailAsUsername = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        realm: {\n            loginWithEmailAllowed: true,\n            registrationEmailAsUsername: true\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-preset-username": {
+          "id": "login-login-ftl--with-preset-username",
+          "name": "With Preset Username",
+          "snippet": "const WithPresetUsername = () => (\n  <KcPageStory\n    kcContext={{\n        login: { username: \"max.mustermann@mail.com\" }\n    }}\n  />\n);",
+          "template": [
+            "const WithPresetUsername = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        login: { username: \"max.mustermann@mail.com\" }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-immutable-preset-username": {
+          "id": "login-login-ftl--with-immutable-preset-username",
+          "name": "With Immutable Preset Username",
+          "snippet": "const WithImmutablePresetUsername = () => (\n  <KcPageStory\n    kcContext={{\n        auth: {\n            attemptedUsername: \"max.mustermann@mail.com\",\n            showUsername: true\n        },\n        usernameHidden: true,\n        message: {\n            type: \"info\",\n            summary: \"Please re-authenticate to continue\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithImmutablePresetUsername = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        auth: {\n            attemptedUsername: \"max.mustermann@mail.com\",\n            showUsername: true\n        },\n        usernameHidden: true,\n        message: {\n            type: \"info\",\n            summary: \"Please re-authenticate to continue\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-social-providers": {
+          "id": "login-login-ftl--with-social-providers",
+          "name": "With Social Providers",
+          "snippet": "const WithSocialProviders = () => (\n  <KcPageStory\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: [\n                {\n                    loginUrl: \"google\",\n                    alias: \"google\",\n                    providerId: \"google\",\n                    displayName: \"Google\",\n                    iconClasses: \"fa fa-google\"\n                },\n                {\n                    loginUrl: \"microsoft\",\n                    alias: \"microsoft\",\n                    providerId: \"microsoft\",\n                    displayName: \"Microsoft\",\n                    iconClasses: \"fa fa-windows\"\n                },\n                {\n                    loginUrl: \"facebook\",\n                    alias: \"facebook\",\n                    providerId: \"facebook\",\n                    displayName: \"Facebook\",\n                    iconClasses: \"fa fa-facebook\"\n                },\n                {\n                    loginUrl: \"instagram\",\n                    alias: \"instagram\",\n                    providerId: \"instagram\",\n                    displayName: \"Instagram\",\n                    iconClasses: \"fa fa-instagram\"\n                },\n                {\n                    loginUrl: \"twitter\",\n                    alias: \"twitter\",\n                    providerId: \"twitter\",\n                    displayName: \"Twitter\",\n                    iconClasses: \"fa fa-twitter\"\n                },\n                {\n                    loginUrl: \"linkedin\",\n                    alias: \"linkedin\",\n                    providerId: \"linkedin\",\n                    displayName: \"LinkedIn\",\n                    iconClasses: \"fa fa-linkedin\"\n                },\n                {\n                    loginUrl: \"stackoverflow\",\n                    alias: \"stackoverflow\",\n                    providerId: \"stackoverflow\",\n                    displayName: \"Stackoverflow\",\n                    iconClasses: \"fa fa-stack-overflow\"\n                },\n                {\n                    loginUrl: \"github\",\n                    alias: \"github\",\n                    providerId: \"github\",\n                    displayName: \"Github\",\n                    iconClasses: \"fa fa-github\"\n                },\n                {\n                    loginUrl: \"gitlab\",\n                    alias: \"gitlab\",\n                    providerId: \"gitlab\",\n                    displayName: \"Gitlab\",\n                    iconClasses: \"fa fa-gitlab\"\n                },\n                {\n                    loginUrl: \"bitbucket\",\n                    alias: \"bitbucket\",\n                    providerId: \"bitbucket\",\n                    displayName: \"Bitbucket\",\n                    iconClasses: \"fa fa-bitbucket\"\n                },\n                {\n                    loginUrl: \"paypal\",\n                    alias: \"paypal\",\n                    providerId: \"paypal\",\n                    displayName: \"PayPal\",\n                    iconClasses: \"fa fa-paypal\"\n                },\n                {\n                    loginUrl: \"openshift\",\n                    alias: \"openshift\",\n                    providerId: \"openshift\",\n                    displayName: \"OpenShift\",\n                    iconClasses: \"fa fa-cloud\"\n                }\n            ]\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithSocialProviders = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: [\n                {\n                    loginUrl: \"google\",\n                    alias: \"google\",\n                    providerId: \"google\",\n                    displayName: \"Google\",\n                    iconClasses: \"fa fa-google\"\n                },\n                {\n                    loginUrl: \"microsoft\",\n                    alias: \"microsoft\",\n                    providerId: \"microsoft\",\n                    displayName: \"Microsoft\",\n                    iconClasses: \"fa fa-windows\"\n                },\n                {\n                    loginUrl: \"facebook\",\n                    alias: \"facebook\",\n                    providerId: \"facebook\",\n                    displayName: \"Facebook\",\n                    iconClasses: \"fa fa-facebook\"\n                },\n                {\n                    loginUrl: \"instagram\",\n                    alias: \"instagram\",\n                    providerId: \"instagram\",\n                    displayName: \"Instagram\",\n                    iconClasses: \"fa fa-instagram\"\n                },\n                {\n                    loginUrl: \"twitter\",\n                    alias: \"twitter\",\n                    providerId: \"twitter\",\n                    displayName: \"Twitter\",\n                    iconClasses: \"fa fa-twitter\"\n                },\n                {\n                    loginUrl: \"linkedin\",\n                    alias: \"linkedin\",\n                    providerId: \"linkedin\",\n                    displayName: \"LinkedIn\",\n                    iconClasses: \"fa fa-linkedin\"\n                },\n                {\n                    loginUrl: \"stackoverflow\",\n                    alias: \"stackoverflow\",\n                    providerId: \"stackoverflow\",\n                    displayName: \"Stackoverflow\",\n                    iconClasses: \"fa fa-stack-overflow\"\n                },\n                {\n                    loginUrl: \"github\",\n                    alias: \"github\",\n                    providerId: \"github\",\n                    displayName: \"Github\",\n                    iconClasses: \"fa fa-github\"\n                },\n                {\n                    loginUrl: \"gitlab\",\n                    alias: \"gitlab\",\n                    providerId: \"gitlab\",\n                    displayName: \"Gitlab\",\n                    iconClasses: \"fa fa-gitlab\"\n                },\n                {\n                    loginUrl: \"bitbucket\",\n                    alias: \"bitbucket\",\n                    providerId: \"bitbucket\",\n                    displayName: \"Bitbucket\",\n                    iconClasses: \"fa fa-bitbucket\"\n                },\n                {\n                    loginUrl: \"paypal\",\n                    alias: \"paypal\",\n                    providerId: \"paypal\",\n                    displayName: \"PayPal\",\n                    iconClasses: \"fa fa-paypal\"\n                },\n                {\n                    loginUrl: \"openshift\",\n                    alias: \"openshift\",\n                    providerId: \"openshift\",\n                    displayName: \"OpenShift\",\n                    iconClasses: \"fa fa-cloud\"\n                }\n            ]\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--without-password-field": {
+          "id": "login-login-ftl--without-password-field",
+          "name": "Without Password Field",
+          "snippet": "const WithoutPasswordField = () => (\n  <KcPageStory\n    kcContext={{\n        realm: { password: false }\n    }}\n  />\n);",
+          "template": [
+            "const WithoutPasswordField = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        realm: { password: false }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-error-message": {
+          "id": "login-login-ftl--with-error-message",
+          "name": "With Error Message",
+          "snippet": "const WithErrorMessage = () => (\n  <KcPageStory\n    kcContext={{\n        message: {\n            summary:\n                \"The time allotted for the connection has elapsed.<br/>The login process will restart from the beginning.\",\n            type: \"error\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithErrorMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        message: {\n            summary:\n                \"The time allotted for the connection has elapsed.<br/>The login process will restart from the beginning.\",\n            type: \"error\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-one-social-provider": {
+          "id": "login-login-ftl--with-one-social-provider",
+          "name": "With One Social Provider",
+          "snippet": "const WithOneSocialProvider = () => (\n  <KcPageStory\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: [\n                {\n                    loginUrl: \"google\",\n                    alias: \"google\",\n                    providerId: \"google\",\n                    displayName: \"Google\",\n                    iconClasses: \"fa fa-google\"\n                }\n            ]\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithOneSocialProvider = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: [\n                {\n                    loginUrl: \"google\",\n                    alias: \"google\",\n                    providerId: \"google\",\n                    displayName: \"Google\",\n                    iconClasses: \"fa fa-google\"\n                }\n            ]\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-two-social-providers": {
+          "id": "login-login-ftl--with-two-social-providers",
+          "name": "With Two Social Providers",
+          "snippet": "const WithTwoSocialProviders = () => (\n  <KcPageStory\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: [\n                {\n                    loginUrl: \"google\",\n                    alias: \"google\",\n                    providerId: \"google\",\n                    displayName: \"Google\",\n                    iconClasses: \"fa fa-google\"\n                },\n                {\n                    loginUrl: \"microsoft\",\n                    alias: \"microsoft\",\n                    providerId: \"microsoft\",\n                    displayName: \"Microsoft\",\n                    iconClasses: \"fa fa-windows\"\n                }\n            ]\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithTwoSocialProviders = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: [\n                {\n                    loginUrl: \"google\",\n                    alias: \"google\",\n                    providerId: \"google\",\n                    displayName: \"Google\",\n                    iconClasses: \"fa fa-google\"\n                },\n                {\n                    loginUrl: \"microsoft\",\n                    alias: \"microsoft\",\n                    providerId: \"microsoft\",\n                    displayName: \"Microsoft\",\n                    iconClasses: \"fa fa-windows\"\n                }\n            ]\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-no-social-providers": {
+          "id": "login-login-ftl--with-no-social-providers",
+          "name": "With No Social Providers",
+          "snippet": "const WithNoSocialProviders = () => (\n  <KcPageStory\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: []\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithNoSocialProviders = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: []\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-more-than-two-social-providers": {
+          "id": "login-login-ftl--with-more-than-two-social-providers",
+          "name": "With More Than Two Social Providers",
+          "snippet": "const WithMoreThanTwoSocialProviders = () => (\n  <KcPageStory\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: [\n                {\n                    loginUrl: \"google\",\n                    alias: \"google\",\n                    providerId: \"google\",\n                    displayName: \"Google\",\n                    iconClasses: \"fa fa-google\"\n                },\n                {\n                    loginUrl: \"microsoft\",\n                    alias: \"microsoft\",\n                    providerId: \"microsoft\",\n                    displayName: \"Microsoft\",\n                    iconClasses: \"fa fa-windows\"\n                },\n                {\n                    loginUrl: \"facebook\",\n                    alias: \"facebook\",\n                    providerId: \"facebook\",\n                    displayName: \"Facebook\",\n                    iconClasses: \"fa fa-facebook\"\n                },\n                {\n                    loginUrl: \"twitter\",\n                    alias: \"twitter\",\n                    providerId: \"twitter\",\n                    displayName: \"Twitter\",\n                    iconClasses: \"fa fa-twitter\"\n                }\n            ]\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithMoreThanTwoSocialProviders = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: [\n                {\n                    loginUrl: \"google\",\n                    alias: \"google\",\n                    providerId: \"google\",\n                    displayName: \"Google\",\n                    iconClasses: \"fa fa-google\"\n                },\n                {\n                    loginUrl: \"microsoft\",\n                    alias: \"microsoft\",\n                    providerId: \"microsoft\",\n                    displayName: \"Microsoft\",\n                    iconClasses: \"fa fa-windows\"\n                },\n                {\n                    loginUrl: \"facebook\",\n                    alias: \"facebook\",\n                    providerId: \"facebook\",\n                    displayName: \"Facebook\",\n                    iconClasses: \"fa fa-facebook\"\n                },\n                {\n                    loginUrl: \"twitter\",\n                    alias: \"twitter\",\n                    providerId: \"twitter\",\n                    displayName: \"Twitter\",\n                    iconClasses: \"fa fa-twitter\"\n                }\n            ]\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-ftl--with-social-providers-and-without-remember-me": {
+          "id": "login-login-ftl--with-social-providers-and-without-remember-me",
+          "name": "With Social Providers And Without Remember Me",
+          "snippet": "const WithSocialProvidersAndWithoutRememberMe = () => (\n  <KcPageStory\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: [\n                {\n                    loginUrl: \"google\",\n                    alias: \"google\",\n                    providerId: \"google\",\n                    displayName: \"Google\",\n                    iconClasses: \"fa fa-google\"\n                }\n            ]\n        },\n        realm: { rememberMe: false }\n    }}\n  />\n);",
+          "template": [
+            "const WithSocialProvidersAndWithoutRememberMe = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        social: {\n            displayInfo: true,\n            providers: [\n                {\n                    loginUrl: \"google\",\n                    alias: \"google\",\n                    providerId: \"google\",\n                    displayName: \"Google\",\n                    iconClasses: \"fa fa-google\"\n                }\n            ]\n        },\n        realm: { rememberMe: false }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

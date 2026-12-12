@@ -1,0 +1,133 @@
+{
+  "components": {
+    "login-login-otp-ftl": {
+      "id": "login-login-otp-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-otp/Page.stories.tsx",
+      "stories": {
+        "login-login-otp-ftl--default": {
+          "id": "login-login-otp-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-login-otp-ftl--multiple-otp-credentials": {
+          "id": "login-login-otp-ftl--multiple-otp-credentials",
+          "name": "Multiple Otp Credentials",
+          "snippet": "const MultipleOtpCredentials = () => (\n  <KcPageStory\n    kcContext={{\n        otpLogin: {\n            userOtpCredentials: [\n                { id: \"credential1\", userLabel: \"Device 1\" },\n                { id: \"credential2\", userLabel: \"Device 2\" },\n                { id: \"credential3\", userLabel: \"Device 3\" },\n                { id: \"credential4\", userLabel: \"Device 4\" },\n                { id: \"credential5\", userLabel: \"Device 5\" },\n                { id: \"credential6\", userLabel: \"Device 6\" }\n            ],\n            selectedCredentialId: \"credential1\"\n        },\n        url: {\n            loginAction: \"/login-action\"\n        },\n        messagesPerField: {\n            existsError: () => false\n        }\n    }}\n  />\n);",
+          "template": [
+            "const MultipleOtpCredentials = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        otpLogin: {\n            userOtpCredentials: [\n                { id: \"credential1\", userLabel: \"Device 1\" },\n                { id: \"credential2\", userLabel: \"Device 2\" },\n                { id: \"credential3\", userLabel: \"Device 3\" },\n                { id: \"credential4\", userLabel: \"Device 4\" },\n                { id: \"credential5\", userLabel: \"Device 5\" },\n                { id: \"credential6\", userLabel: \"Device 6\" }\n            ],\n            selectedCredentialId: \"credential1\"\n        },\n        url: {\n            loginAction: \"/login-action\"\n        },\n        messagesPerField: {\n            existsError: () => false\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "MultipleOtpCredentials:\n- Purpose: Tests the behavior when the user has multiple OTP credentials to choose from.\n- Scenario: Simulates the scenario where the user is presented with multiple OTP credentials and must select one to proceed.\n- Key Aspect: Ensures that multiple OTP credentials are listed and selectable, and the correct credential is selected by default."
+        },
+        "login-login-otp-ftl--with-otp-error": {
+          "id": "login-login-otp-ftl--with-otp-error",
+          "name": "With Otp Error",
+          "snippet": "const WithOtpError = () => (\n  <KcPageStory\n    kcContext={{\n        otpLogin: {\n            userOtpCredentials: []\n        },\n        url: {\n            loginAction: \"/login-action\"\n        },\n        messagesPerField: {\n            existsError: (field: string) => field === \"totp\",\n            get: () => \"Invalid OTP code\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithOtpError = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        otpLogin: {\n            userOtpCredentials: []\n        },\n        url: {\n            loginAction: \"/login-action\"\n        },\n        messagesPerField: {\n            existsError: (field: string) => field === \"totp\",\n            get: () => \"Invalid OTP code\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithOtpError:\n- Purpose: Tests the behavior when an error occurs with the OTP field (e.g., invalid OTP code).\n- Scenario: Simulates an invalid OTP code scenario where an error message is displayed.\n- Key Aspect: Ensures that the OTP input displays error messages correctly and the error is visible."
+        },
+        "login-login-otp-ftl--no-otp-credentials": {
+          "id": "login-login-otp-ftl--no-otp-credentials",
+          "name": "No Otp Credentials",
+          "snippet": "const NoOtpCredentials = () => (\n  <KcPageStory\n    kcContext={{\n        otpLogin: {\n            userOtpCredentials: []\n        },\n        url: {\n            loginAction: \"/login-action\"\n        },\n        messagesPerField: {\n            existsError: () => false\n        }\n    }}\n  />\n);",
+          "template": [
+            "const NoOtpCredentials = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        otpLogin: {\n            userOtpCredentials: []\n        },\n        url: {\n            loginAction: \"/login-action\"\n        },\n        messagesPerField: {\n            existsError: () => false\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "NoOtpCredentials:\n- Purpose: Tests the behavior when no OTP credentials are provided for the user.\n- Scenario: Simulates the scenario where the user is not presented with any OTP credentials, and only the OTP input is displayed.\n- Key Aspect: Ensures that the component handles cases where there are no user OTP credentials, and the user is only prompted for the OTP code."
+        },
+        "login-login-otp-ftl--with-error-and-multiple-otp-credentials": {
+          "id": "login-login-otp-ftl--with-error-and-multiple-otp-credentials",
+          "name": "With Error And Multiple Otp Credentials",
+          "snippet": "const WithErrorAndMultipleOtpCredentials = () => (\n  <KcPageStory\n    kcContext={{\n        otpLogin: {\n            userOtpCredentials: [\n                { id: \"credential1\", userLabel: \"Device 1\" },\n                { id: \"credential2\", userLabel: \"Device 2\" }\n            ],\n            selectedCredentialId: \"credential1\"\n        },\n        url: {\n            loginAction: \"/login-action\"\n        },\n        messagesPerField: {\n            existsError: (field: string) => field === \"totp\",\n            get: () => \"Invalid OTP code\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithErrorAndMultipleOtpCredentials = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        otpLogin: {\n            userOtpCredentials: [\n                { id: \"credential1\", userLabel: \"Device 1\" },\n                { id: \"credential2\", userLabel: \"Device 2\" }\n            ],\n            selectedCredentialId: \"credential1\"\n        },\n        url: {\n            loginAction: \"/login-action\"\n        },\n        messagesPerField: {\n            existsError: (field: string) => field === \"totp\",\n            get: () => \"Invalid OTP code\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithErrorAndMultipleOtpCredentials:\n- Purpose: Tests behavior when there is both an error in the OTP field and multiple OTP credentials.\n- Scenario: Simulates the case where the user has multiple OTP credentials and encounters an error with the OTP input.\n- Key Aspect: Ensures that the component can handle both multiple OTP credentials and display an error message simultaneously."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

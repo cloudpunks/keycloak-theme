@@ -1,0 +1,55 @@
+{
+  "components": {
+    "login-login-page-expired-ftl": {
+      "id": "login-login-page-expired-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-page-expired/Page.stories.tsx",
+      "stories": {
+        "login-login-page-expired-ftl--default": {
+          "id": "login-login-page-expired-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-login-page-expired-ftl--with-error-message": {
+          "id": "login-login-page-expired-ftl--with-error-message",
+          "name": "With Error Message",
+          "snippet": "const WithErrorMessage = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginRestartFlowUrl: \"/mock-restart-flow\",\n            loginAction: \"/mock-continue-login\"\n        },\n        message: {\n            type: \"error\",\n            summary: \"An error occurred while processing your session.\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithErrorMessage = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginRestartFlowUrl: \"/mock-restart-flow\",\n            loginAction: \"/mock-continue-login\"\n        },\n        message: {\n            type: \"error\",\n            summary: \"An error occurred while processing your session.\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithErrorMessage:\n- Purpose: Tests behavior when an error message is displayed along with the page expiration message.\n- Scenario: Simulates a case where the session expired due to an error, and an error message is displayed alongside the expiration message.\n- Key Aspect: Ensures that error messages are displayed correctly in addition to the page expiration notice."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

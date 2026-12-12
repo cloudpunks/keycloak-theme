@@ -1,0 +1,129 @@
+{
+  "components": {
+    "login-login-config-totp-ftl": {
+      "id": "login-login-config-totp-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-config-totp/Page.stories.tsx",
+      "stories": {
+        "login-login-config-totp-ftl--default": {
+          "id": "login-login-config-totp-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-login-config-totp-ftl--with-manual-set-up": {
+          "id": "login-login-config-totp-ftl--with-manual-set-up",
+          "name": "With Manual Set Up",
+          "snippet": "const WithManualSetUp = () => (\n  <KcPageStory\n    kcContext={{\n        mode: \"manual\"\n    }}\n  />\n);",
+          "template": [
+            "const WithManualSetUp = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        mode: \"manual\"\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-config-totp-ftl--with-error": {
+          "id": "login-login-config-totp-ftl--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <KcPageStory\n    kcContext={{\n        messagesPerField: {\n            get: (fieldName: string) =>\n                fieldName === \"totp\" ? \"Invalid TOTP\" : undefined,\n            exists: (fieldName: string) => fieldName === \"totp\",\n            existsError: (fieldName: string) => fieldName === \"totp\",\n            printIfExists: <T,>(fieldName: string, x: T) =>\n                fieldName === \"totp\" ? x : undefined\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        messagesPerField: {\n            get: (fieldName: string) =>\n                fieldName === \"totp\" ? \"Invalid TOTP\" : undefined,\n            exists: (fieldName: string) => fieldName === \"totp\",\n            existsError: (fieldName: string) => fieldName === \"totp\",\n            printIfExists: <T,>(fieldName: string, x: T) =>\n                fieldName === \"totp\" ? x : undefined\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-config-totp-ftl--with-app-initiated-action": {
+          "id": "login-login-config-totp-ftl--with-app-initiated-action",
+          "name": "With App Initiated Action",
+          "snippet": "const WithAppInitiatedAction = () => (\n  <KcPageStory\n    kcContext={{\n        isAppInitiatedAction: true\n    }}\n  />\n);",
+          "template": [
+            "const WithAppInitiatedAction = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        isAppInitiatedAction: true\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-login-config-totp-ftl--with-pre-filled-user-label": {
+          "id": "login-login-config-totp-ftl--with-pre-filled-user-label",
+          "name": "With Pre Filled User Label",
+          "snippet": "const WithPreFilledUserLabel = () => (\n  <KcPageStory\n    kcContext={{\n        totp: {\n            otpCredentials: [{ userLabel: \"MyDevice\" }]\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithPreFilledUserLabel = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        totp: {\n            otpCredentials: [{ userLabel: \"MyDevice\" }]\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

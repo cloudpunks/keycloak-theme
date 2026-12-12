@@ -1,0 +1,104 @@
+{
+  "components": {
+    "login-delete-account-confirm-ftl": {
+      "id": "login-delete-account-confirm-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/delete-account-confirm/Page.stories.tsx",
+      "stories": {
+        "login-delete-account-confirm-ftl--default": {
+          "id": "login-delete-account-confirm-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-delete-account-confirm-ftl--with-aia-flow": {
+          "id": "login-delete-account-confirm-ftl--with-aia-flow",
+          "name": "With AIA Flow",
+          "snippet": "const WithAIAFlow = () => (\n  <KcPageStory\n    kcContext={{\n        triggered_from_aia: true,\n        url: { loginAction: \"/login-action\" }\n    }}\n  />\n);",
+          "template": [
+            "const WithAIAFlow = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        triggered_from_aia: true,\n        url: { loginAction: \"/login-action\" }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-delete-account-confirm-ftl--without-aia-flow": {
+          "id": "login-delete-account-confirm-ftl--without-aia-flow",
+          "name": "Without AIA Flow",
+          "snippet": "const WithoutAIAFlow = () => (\n  <KcPageStory\n    kcContext={{\n        triggered_from_aia: false,\n        url: { loginAction: \"/login-action\" }\n    }}\n  />\n);",
+          "template": [
+            "const WithoutAIAFlow = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        triggered_from_aia: false,\n        url: { loginAction: \"/login-action\" }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "login-delete-account-confirm-ftl--with-custom-button-style": {
+          "id": "login-delete-account-confirm-ftl--with-custom-button-style",
+          "name": "With Custom Button Style",
+          "snippet": "const WithCustomButtonStyle = () => (\n  <KcPageStory\n    kcContext={{\n        triggered_from_aia: true,\n        url: { loginAction: \"/login-action\" }\n    }}\n  />\n);",
+          "template": [
+            "const WithCustomButtonStyle = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        triggered_from_aia: true,\n        url: { loginAction: \"/login-action\" }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

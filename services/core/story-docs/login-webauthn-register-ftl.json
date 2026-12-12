@@ -1,0 +1,81 @@
+{
+  "components": {
+    "login-webauthn-register-ftl": {
+      "id": "login-webauthn-register-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/webauthn-register/Page.stories.tsx",
+      "stories": {
+        "login-webauthn-register-ftl--default": {
+          "id": "login-webauthn-register-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-webauthn-register-ftl--with-retry-available": {
+          "id": "login-webauthn-register-ftl--with-retry-available",
+          "name": "With Retry Available",
+          "snippet": "const WithRetryAvailable = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        isSetRetry: true,\n        isAppInitiatedAction: false\n    }}\n  />\n);",
+          "template": [
+            "const WithRetryAvailable = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        isSetRetry: true,\n        isAppInitiatedAction: false\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithRetryAvailable:\n- Purpose: Tests when the user is allowed to retry WebAuthn registration after a failure.\n- Scenario: The component renders the form with a retry option.\n- Key Aspect: Ensures the retry functionality is available and the form allows the user to retry."
+        },
+        "login-webauthn-register-ftl--with-error-during-registration": {
+          "id": "login-webauthn-register-ftl--with-error-during-registration",
+          "name": "With Error During Registration",
+          "snippet": "const WithErrorDuringRegistration = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        isSetRetry: false,\n        isAppInitiatedAction: false,\n        message: {\n            summary:\n                \"An error occurred during WebAuthn registration. Please try again.\",\n            type: \"error\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithErrorDuringRegistration = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        isSetRetry: false,\n        isAppInitiatedAction: false,\n        message: {\n            summary:\n                \"An error occurred during WebAuthn registration. Please try again.\",\n            type: \"error\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithErrorDuringRegistration:\n- Purpose: Tests when an error occurs during WebAuthn registration.\n- Scenario: The component displays an error message related to WebAuthn registration failure.\n- Key Aspect: Ensures the error message is displayed correctly, informing the user of the registration failure."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

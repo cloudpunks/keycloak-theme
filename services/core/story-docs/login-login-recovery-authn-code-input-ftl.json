@@ -1,0 +1,29 @@
+{
+  "components": {
+    "login-login-recovery-authn-code-input-ftl": {
+      "id": "login-login-recovery-authn-code-input-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/login-recovery-authn-code-input/Page.stories.tsx",
+      "stories": {
+        "login-login-recovery-authn-code-input-ftl--default": {
+          "id": "login-login-recovery-authn-code-input-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "login-saml-post-form-ftl": {
+      "id": "login-saml-post-form-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/saml-post-form/Page.stories.tsx",
+      "stories": {
+        "login-saml-post-form-ftl--default": {
+          "id": "login-saml-post-form-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

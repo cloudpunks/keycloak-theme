@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-error-ftl": {
+      "id": "login-error-ftl",
+      "path": "./src/login/pages/error/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/error/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/error/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/error/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\n﻿import { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"error.ftl\" });\n\nconst meta = {\n    title: \"login/error.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\n\nexport const WithAnotherMessage: Story = {\n    args: {\n        kcContext: {\n            message: { summary: \"With another error message\" }\n        }\n    }\n};\n\nexport const WithHtmlErrorMessage: Story = {\n    args: {\n        kcContext: {\n            message: {\n                summary:\n                    \"<strong>Error:</strong> Something went wrong. <a href='https://example.com'>Go back</a>\"\n            }\n        }\n    }\n};\nexport const FrenchError: Story = {\n    args: {\n        kcContext: {\n            locale: { currentLanguageTag: \"fr\" },\n            message: { summary: \"Une erreur s'est produite\" }\n        }\n    }\n};\nexport const WithSkipLink: Story = {\n    args: {\n        kcContext: {\n            message: { summary: \"An error occurred\" },\n            skipLink: true,\n            client: {\n                baseUrl: \"https://example.com\"\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

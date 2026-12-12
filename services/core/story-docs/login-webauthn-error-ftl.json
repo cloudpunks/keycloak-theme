@@ -1,0 +1,107 @@
+{
+  "components": {
+    "login-webauthn-error-ftl": {
+      "id": "login-webauthn-error-ftl",
+      "name": "KcPageStory",
+      "path": "./src/login/pages/webauthn-error/Page.stories.tsx",
+      "stories": {
+        "login-webauthn-error-ftl--default": {
+          "id": "login-webauthn-error-ftl--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KcPageStory />;",
+          "template": [
+            "const Default = () => <KcPageStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "login-webauthn-error-ftl--with-retry-available": {
+          "id": "login-webauthn-error-ftl--with-retry-available",
+          "name": "With Retry Available",
+          "snippet": "const WithRetryAvailable = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        isAppInitiatedAction: false,\n        message: {\n            summary: \"WebAuthn authentication failed. Please try again.\",\n            type: \"error\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithRetryAvailable = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        isAppInitiatedAction: false,\n        message: {\n            summary: \"WebAuthn authentication failed. Please try again.\",\n            type: \"error\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithRetryAvailable:\n- Purpose: Tests when the user can retry the WebAuthn authentication after an error.\n- Scenario: The component renders with a \"Try Again\" button to allow retrying the authentication process.\n- Key Aspect: Ensures the retry button functionality is visible and the user can retry authentication."
+        },
+        "login-webauthn-error-ftl--with-app-initiated-action": {
+          "id": "login-webauthn-error-ftl--with-app-initiated-action",
+          "name": "With App Initiated Action",
+          "snippet": "const WithAppInitiatedAction = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        isAppInitiatedAction: true,\n        message: {\n            summary: \"WebAuthn authentication failed. You can try again or cancel.\",\n            type: \"error\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithAppInitiatedAction = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        isAppInitiatedAction: true,\n        message: {\n            summary: \"WebAuthn authentication failed. You can try again or cancel.\",\n            type: \"error\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithAppInitiatedAction:\n- Purpose: Tests when the WebAuthn error form is part of an application-initiated action.\n- Scenario: The component renders with both a \"Try Again\" button and a \"Cancel\" button for app-initiated actions.\n- Key Aspect: Ensures the form renders correctly with both \"Try Again\" and \"Cancel\" options."
+        },
+        "login-webauthn-error-ftl--with-java-script-disabled": {
+          "id": "login-webauthn-error-ftl--with-java-script-disabled",
+          "name": "With Java Script Disabled",
+          "snippet": "const WithJavaScriptDisabled = () => (\n  <KcPageStory\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        isAppInitiatedAction: false,\n        message: {\n            summary: \"JavaScript is disabled or not working. Please retry manually.\",\n            type: \"warning\"\n        }\n    }}\n  />\n);",
+          "template": [
+            "const WithJavaScriptDisabled = () => (\n  <KcPageStory",
+            {
+              "kind": "attr",
+              "arg": "kcContext",
+              "text": "\n    kcContext={{\n        url: {\n            loginAction: \"/mock-login-action\"\n        },\n        isAppInitiatedAction: false,\n        message: {\n            summary: \"JavaScript is disabled or not working. Please retry manually.\",\n            type: \"warning\"\n        }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kcContext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "WithJavaScriptDisabled:\n- Purpose: Tests the behavior when JavaScript is disabled or not functioning.\n- Scenario: The component renders with a message prompting the user to retry manually without JavaScript.\n- Key Aspect: Ensures the retry mechanism works properly when JavaScript is disabled or unavailable."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

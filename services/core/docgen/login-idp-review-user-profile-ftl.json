@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-idp-review-user-profile-ftl": {
+      "id": "login-idp-review-user-profile-ftl",
+      "path": "./src/login/pages/idp-review-user-profile/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/idp-review-user-profile/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/idp-review-user-profile/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/idp-review-user-profile/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"idp-review-user-profile.ftl\" });\n\nconst meta = {\n    title: \"login/idp-review-user-profile.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\nexport const WithFormValidationErrors: Story = {\n    args: {\n        kcContext: {\n            messagesPerField: {\n                existsError: (fieldName: string) =>\n                    [\"email\", \"firstName\"].includes(fieldName),\n                get: (fieldName: string) => {\n                    if (fieldName === \"email\") return \"Invalid email format.\";\n                    if (fieldName === \"firstName\") return \"First name is required.\";\n                }\n            }\n        }\n    }\n};\nexport const WithReadOnlyFields: Story = {\n    args: {\n        kcContext: {\n            profile: {\n                attributesByName: {\n                    email: { value: \"jane.doe@example.com\", readOnly: true },\n                    firstName: { value: \"Jane\", readOnly: false }\n                }\n            }\n        }\n    }\n};\nexport const WithPrefilledFormFields: Story = {\n    args: {\n        kcContext: {\n            profile: {\n                attributesByName: {\n                    firstName: { value: \"Jane\" },\n                    lastName: { value: \"Doe\" },\n                    email: { value: \"jane.doe@example.com\" }\n                }\n            }\n        }\n    }\n};\n"
+      }
+    }
+  }
+}

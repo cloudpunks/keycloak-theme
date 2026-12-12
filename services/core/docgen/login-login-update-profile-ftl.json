@@ -1,0 +1,14 @@
+{
+  "components": {
+    "login-login-update-profile-ftl": {
+      "id": "login-login-update-profile-ftl",
+      "path": "./src/login/pages/login-update-profile/Page.stories.tsx",
+      "name": "KcPageStory",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"KcPageStory\" component.\nsrc/login/pages/login-update-profile/Page.stories.tsx: (16:0)\n> 16 | const meta = {\n     | ^\n\n./src/login/pages/login-update-profile/Page.stories.tsx:\n/**\n * WARNING: Before modifying this file, run the following command:\n * \n * $ npx keycloakify own --path \"login/pages/login-update-profile/Page.stories.tsx\"\n * \n * This file is provided by @oussemasahbeni/keycloakify-login-shadcn version 250004.0.24.\n * It was copied into your repository by the postinstall script: `keycloakify sync-extensions`.\n */\n\n/* eslint-disable */\n\nimport { createKcPageStory, type Meta, type StoryObj } from \"../../mocks/KcPageStory\";\n\nconst { KcPageStory } = createKcPageStory({ pageId: \"login-update-profile.ftl\" });\n\nconst meta = {\n    title: \"login/login-update-profile.ftl\",\n    component: KcPageStory\n} satisfies Meta<typeof KcPageStory>;\n\nexport default meta;\n\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {};\n\n/**\n * WithProfileError:\n * - Purpose: Tests when an error occurs in one or more profile fields (e.g., invalid email format).\n * - Scenario: The component displays error messages next to the affected fields.\n * - Key Aspect: Ensures the profile fields show error messages when validation fails.\n */\nexport const WithProfileError: Story = {\n    args: {\n        kcContext: {\n            url: {\n                loginAction: \"/mock-login-action\"\n            },\n            messagesPerField: {\n                existsError: (field: string) => field === \"email\",\n                get: () => \"Invalid email format\"\n            },\n            isAppInitiatedAction: false\n        }\n    }\n};\n"
+      }
+    }
+  }
+}
