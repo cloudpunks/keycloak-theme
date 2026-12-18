@@ -10,6 +10,8 @@ export default defineConfig(
     globalIgnores([
       '.cache/',
       'dist/',
+      'dist_keycloak/',
+      'storybook-static/',
       'public/keycloakify-dev-resources/'
     ]), {
       files: ['**/*.{ts,tsx}'],

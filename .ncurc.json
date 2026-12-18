@@ -1,0 +1,3 @@
+{
+  "reject": ["@keycloakify/login-ui", "typescript"]
+}
