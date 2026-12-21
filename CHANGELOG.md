@@ -1,5 +1,33 @@
 # Changelog
 
+## [4.0.0](https://github.com/cloudpunks/keycloak-theme/compare/v3.0.0...v4.0.0) (2026-12-21)
+
+* apply standard editorconfig ([c430865](https://github.com/cloudpunks/keycloak-theme/commit/c43086589a2a5bfae278455a7bcc52c729a4bffd))
+* automated release update [skip ci] ([85d168a](https://github.com/cloudpunks/keycloak-theme/commit/85d168afc3cdaaff03abd72bef6200fc485231a1))
+* **locks:** lock file maintenance ([#158](https://github.com/cloudpunks/keycloak-theme/issues/158)) ([5ba28c1](https://github.com/cloudpunks/keycloak-theme/commit/5ba28c1c03c3e8d9a5a5e09dfb4400c721799ff0))
+
+### Features
+
+* **major:** update dependency betterleaks to v2 ([#156](https://github.com/cloudpunks/keycloak-theme/issues/156)) ([906d3a8](https://github.com/cloudpunks/keycloak-theme/commit/906d3a8cc061a9a1776a081d36d82fae53e27ad2))
+* **minor:** update dependency eslint to v10.17.0 ([#145](https://github.com/cloudpunks/keycloak-theme/issues/145)) ([a55b924](https://github.com/cloudpunks/keycloak-theme/commit/a55b92424636645da9cf6bd2b76f092b5c5c5afe))
+* **minor:** update dependency lucide-react to v1.91.0 ([8ea36ac](https://github.com/cloudpunks/keycloak-theme/commit/8ea36ace2c6e7e59c787e03a359ab19ec9238bc3))
+* **minor:** update dependency lucide-react to v1.92.0 ([#154](https://github.com/cloudpunks/keycloak-theme/issues/154)) ([bddf71a](https://github.com/cloudpunks/keycloak-theme/commit/bddf71ab2c8e1af01278941ae9d033a7ead6c813))
+* **minor:** update dependency tw-animate-css to v1.5.0 ([#155](https://github.com/cloudpunks/keycloak-theme/issues/155)) ([0c99644](https://github.com/cloudpunks/keycloak-theme/commit/0c996440ea0d802b847e138d1424ef8acf8e88b6))
+* **minor:** update dependency typescript-eslint to v8.76.0 ([630d3ba](https://github.com/cloudpunks/keycloak-theme/commit/630d3baceb8dab4bd276be69d48edd5f428f37c4))
+* upgrade all dependencies to latest possible version ([722a132](https://github.com/cloudpunks/keycloak-theme/commit/722a132eb03ec77cc0fcc8a0c9118f4be46db69a))
+
+### Bugfixes
+
+* **patch:** update busybox:1.38.0 docker digest to 850f8d5 ([#153](https://github.com/cloudpunks/keycloak-theme/issues/153)) ([25f1f98](https://github.com/cloudpunks/keycloak-theme/commit/25f1f98125b4d6da6ae4c6880face176cd852d24))
+* **patch:** update dependency @fontsource-variable/inter to v5.3.2 ([#146](https://github.com/cloudpunks/keycloak-theme/issues/146)) ([d213dfb](https://github.com/cloudpunks/keycloak-theme/commit/d213dfb797cf5dc2ee34d9218c71a505203b11b3))
+* **patch:** update dependency @types/react to v19.3.4 ([#149](https://github.com/cloudpunks/keycloak-theme/issues/149)) ([f18fef7](https://github.com/cloudpunks/keycloak-theme/commit/f18fef79ec006c866fdca6ef3adb9fc7fbd34019))
+* **patch:** update dependency betterleaks to v2.0.3 ([#157](https://github.com/cloudpunks/keycloak-theme/issues/157)) ([429dbf3](https://github.com/cloudpunks/keycloak-theme/commit/429dbf31c0c307aaf766c3bc90a59cf7316f1143))
+* **patch:** update dependency keycloakify to v11.16.5 ([#148](https://github.com/cloudpunks/keycloak-theme/issues/148)) ([2deafe7](https://github.com/cloudpunks/keycloak-theme/commit/2deafe7537170df190ed9449a6226a1d0f0d24c4))
+* **patch:** update dependency keycloakify to v11.16.6 ([#152](https://github.com/cloudpunks/keycloak-theme/issues/152)) ([ccb210e](https://github.com/cloudpunks/keycloak-theme/commit/ccb210e3f34d212c664efe372b82062d368e72e7))
+* **patch:** update dependency rimraf to v6.1.5 ([#147](https://github.com/cloudpunks/keycloak-theme/issues/147)) ([bb9c8db](https://github.com/cloudpunks/keycloak-theme/commit/bb9c8db1342c9105712233ad025d4780658e8143))
+* **patch:** update dependency vite to v8.4.3 ([c1dd2ad](https://github.com/cloudpunks/keycloak-theme/commit/c1dd2adc8445565d5e0b7204e2bf589478f13097))
+* **patch:** update storybook monorepo to v11.0.5 ([#143](https://github.com/cloudpunks/keycloak-theme/issues/143)) ([4b7f85a](https://github.com/cloudpunks/keycloak-theme/commit/4b7f85ac20878de023977db3377caaecedff544f))
+
 ## [3.0.0](https://github.com/cloudpunks/keycloak-theme/compare/v2.4.0...v3.0.0) (2026-12-14)
 
 * automated release update [skip ci] ([23d2ba5](https://github.com/cloudpunks/keycloak-theme/commit/23d2ba509a6a996c66c7056b4c27bde2e6557542))
