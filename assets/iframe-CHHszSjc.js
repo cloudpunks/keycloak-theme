@@ -1,1 +1,0 @@
-import{t as e}from"./iframe-CUPsJ2RT.js";e();
