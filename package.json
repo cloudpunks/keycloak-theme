@@ -28,7 +28,7 @@
     "@fontsource-variable/source-sans-3": "^5.2.9",
     "@keycloakify/email-native": "~260007.0.0",
     "@keycloakify/login-ui": "~250004.7.0",
-    "@oussemasahbeni/keycloakify-login-shadcn": "^250004.0.24",
+    "@oussemasahbeni/keycloakify-login-shadcn": "^250005.0.0",
     "@tailwindcss/vite": "^4.3.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
