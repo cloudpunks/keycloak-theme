@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";async function t(n){let{elementId:t}=n,e=()=>document.getElementById(t);if(e()===null){let n,t=new Promise(t=>n=t),r=new MutationObserver(()=>{e()!==null&&(r.disconnect(),n())});r.observe(document.body,{childList:!0,subtree:!0}),await t}}function e(){return(e=n((()=>{})))()}export{t as n,e as t};
