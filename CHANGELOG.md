@@ -1,5 +1,26 @@
 # Changelog
 
+## [4.1.0](https://github.com/cloudpunks/keycloak-theme/compare/v4.0.0...v4.1.0) (2026-12-28)
+
+* automated release update [skip ci] ([8b209a2](https://github.com/cloudpunks/keycloak-theme/commit/8b209a2827af82c69ebc8c15b18421b2797b8333))
+
+### Features
+
+* **minor:** update dependency @vitejs/plugin-react to v6.4.0 ([#166](https://github.com/cloudpunks/keycloak-theme/issues/166)) ([46cb53e](https://github.com/cloudpunks/keycloak-theme/commit/46cb53e956c3c3c54f5a587f36296e6a958e29d8))
+* **minor:** update dependency lucide-react to v1.95.0 ([#167](https://github.com/cloudpunks/keycloak-theme/issues/167)) ([f2c8822](https://github.com/cloudpunks/keycloak-theme/commit/f2c8822849252e443ce7fd7df4aa1bf45fc063ab))
+* **minor:** update dependency lucide-react to v1.96.0 ([#169](https://github.com/cloudpunks/keycloak-theme/issues/169)) ([dcf8eb8](https://github.com/cloudpunks/keycloak-theme/commit/dcf8eb85cfd3a9224c0159e316a6f186cd700b49))
+* **minor:** update dependency typescript-eslint to v8.77.0 ([#164](https://github.com/cloudpunks/keycloak-theme/issues/164)) ([2c49aed](https://github.com/cloudpunks/keycloak-theme/commit/2c49aed472b42b1709ea34bf1315df14f5330a1a))
+* **minor:** update storybook monorepo to v11.1.0 ([#168](https://github.com/cloudpunks/keycloak-theme/issues/168)) ([0b9dfcc](https://github.com/cloudpunks/keycloak-theme/commit/0b9dfcc6d0ae33ecac9c72b18987d5cf1c50486d))
+
+### Bugfixes
+
+* **patch:** update dependency globals to v17.15.1 ([#163](https://github.com/cloudpunks/keycloak-theme/issues/163)) ([68fab88](https://github.com/cloudpunks/keycloak-theme/commit/68fab8890f33d0bb3622a9f25e461ab26c85a45a))
+* **patch:** update dependency prek to v0.6.2 ([#161](https://github.com/cloudpunks/keycloak-theme/issues/161)) ([0761e39](https://github.com/cloudpunks/keycloak-theme/commit/0761e39702a9a6a04fd07ba154be99590d721517))
+* **patch:** update dependency rimraf to v6.1.6 ([#160](https://github.com/cloudpunks/keycloak-theme/issues/160)) ([adbb26f](https://github.com/cloudpunks/keycloak-theme/commit/adbb26f36522ef326627afae0aea7822f8cc9d67))
+* **patch:** update dependency vite to v8.4.5 ([#162](https://github.com/cloudpunks/keycloak-theme/issues/162)) ([96b80be](https://github.com/cloudpunks/keycloak-theme/commit/96b80be61ab03e3dc45bd130b7759a15f1da842f))
+* **patch:** update dependency vite to v8.4.6 ([#170](https://github.com/cloudpunks/keycloak-theme/issues/170)) ([2dcf6c3](https://github.com/cloudpunks/keycloak-theme/commit/2dcf6c38ac5a841f57a1897f27f89416dd762aa6))
+* **patch:** update storybook monorepo to v11.0.8 ([#165](https://github.com/cloudpunks/keycloak-theme/issues/165)) ([2a9a357](https://github.com/cloudpunks/keycloak-theme/commit/2a9a35781645cffb5f2dadb8438289a9f70508e6))
+
 ## [4.0.0](https://github.com/cloudpunks/keycloak-theme/compare/v3.0.0...v4.0.0) (2026-12-21)
 
 * apply standard editorconfig ([c430865](https://github.com/cloudpunks/keycloak-theme/commit/c43086589a2a5bfae278455a7bcc52c729a4bffd))
