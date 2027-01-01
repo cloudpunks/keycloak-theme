@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{n as e,t}from"./KcPageStory-B4rlcPCG.js";var r,i,a,o;function s(){return(s=n((()=>{e(),{KcPageStory:r}=t({pageId:`saml-post-form.ftl`}),i={title:`login/saml-post-form.ftl`,component:r},a={},o=[`Default`]})))()}s();export{a as Default,o as __namedExportsOrder,i as default};
